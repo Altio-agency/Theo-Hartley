@@ -1,0 +1,116 @@
+@use '../abstracts' as *;
+
+.display-1 {
+  @include text(display-1);
+}
+.display-2 {
+  @include text(display-2);
+}
+.display-3 {
+  @include text(display-3);
+}
+.title {
+  @include text(title);
+}
+.heading {
+  @include text(heading);
+}
+.lead {
+  @include text(lead);
+  color: color(text);
+  opacity: 0.86;
+  max-width: 38rem;
+  text-wrap: pretty;
+}
+.small {
+  @include text(small);
+}
+.muted {
+  color: color(muted);
+}
+.mono {
+  @include text(label);
+}
+.balance {
+  text-wrap: balance;
+}
+
+// The italic keyword inside a headline: one per headline.
+.display-1 em,
+.display-2 em,
+.display-3 em,
+.title em,
+.accent-em {
+  font-style: italic;
+  color: color(accent-text);
+}
+
+// Section label: small blue square, mono caps
+.eyebrow {
+  @include text(eyebrow);
+  display: flex;
+  align-items: center;
+  gap: space(3);
+  color: color(muted);
+  &::before {
+    content: '';
+    flex: none;
+    width: 0.75rem;
+    height: 0.75rem;
+    background: color(accent);
+  }
+  &--plain {
+    color: color(accent-text);
+    &::before {
+      display: none;
+    }
+  }
+}
+
+.link-underline {
+  @include text(label);
+  font-size: rem(13);
+  border-block-end: 2px solid currentColor;
+  padding-block-end: 3px;
+  letter-spacing: 0.1em;
+  @include focus-ring;
+}
+
+.prose {
+  max-width: 52rem;
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  color: color(text);
+  p + p,
+  p + h2,
+  p + h3,
+  ul + p {
+    margin-block-start: space(5);
+  }
+  h2,
+  h3 {
+    @include text(title);
+    margin-block-start: space(12);
+    margin-block-end: space(4);
+  }
+  ul {
+    list-style: disc;
+    padding-inline-start: space(6);
+    li + li {
+      margin-block-start: space(2);
+    }
+  }
+  a {
+    color: color(accent-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+// Arrows flip in right-to-left languages
+[dir='rtl'] .btn__arrow {
+  transform: scaleX(-1);
+}

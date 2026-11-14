@@ -1,0 +1,52 @@
+@use "sass:map";
+@use "sass:math";
+
+// 4px base spacing scale
+$space-scale: (
+  1: 0.25rem,
+  2: 0.5rem,
+  3: 0.75rem,
+  4: 1rem,
+  5: 1.25rem,
+  6: 1.5rem,
+  8: 2rem,
+  10: 2.5rem,
+  12: 3rem,
+  16: 4rem,
+  20: 5rem,
+  24: 6rem,
+  32: 8rem
+);
+
+$z-layers: (
+  base: 0,
+  raised: 2,
+  sticky: 20,
+  overlay: 40,
+  modal: 60,
+  toast: 80,
+  skip: 100
+);
+
+// Colour tokens live in CSS custom properties so light and dark can swap them: color(accent) -> var(--c-accent)
+@function color($name) {
+  @return var(--c-#{$name});
+}
+
+@function space($step) {
+  @return map.get($space-scale, $step);
+}
+
+@function z($layer) {
+  @return map.get($z-layers, $layer);
+}
+
+@function rem($px) {
+  @return math.div($px, 16) * 1rem;
+}
+
+// Hard offset shadows are the signature of this template: shadow(blue, 6)
+@function shadow($tone: ink, $size: 6) {
+  $c: if($tone == blue, var(--c-shadow), var(--c-shadow-ink));
+  @return #{rem($size)} #{rem($size)} 0 #{$c};
+}

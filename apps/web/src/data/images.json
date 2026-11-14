@@ -1,0 +1,1175 @@
+{
+ "dunes-soft": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsAA4BaJbACdAEO43emAAD+5xFGvGbkN1IOf5GrqLLUEPmTwYGuHcGgXItS11V5d0PbgAA=",
+  "alt": {
+   "en": "Soft dunes at dawn",
+   "fr": "Dunes douces à l'aube"
+  },
+  "cap": {
+   "en": "Soft dunes",
+   "fr": "Dunes douces"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1542401886-65d6c61db217",
+   "imageId": "photo-1542401886-65d6c61db217"
+  }
+ },
+ "dunes-ripples": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoQAAsAA4BaJbACdLoAAwnofKiVkADOOPpjgx3YYe77Jr1r2cTBzXvQSr5QdFOXsblihV0Xd6wrCCcTHmAAAA==",
+  "alt": {
+   "en": "Sand ripples across a dune field",
+   "fr": "Ondulations de sable sur un champ de dunes"
+  },
+  "cap": {
+   "en": "Ripples",
+   "fr": "Ondulations"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1761860630191-42a23635970a",
+   "imageId": "photo-1761860630191-42a23635970a"
+  }
+ },
+ "dunes-erg-chebbi": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJagCdGuAt/8DztyUAAD+kXQbkQ7KyIHk0/Ne2/s6UAdq8HrUxGJPerSaRQh/QGb8vYpwAAA=",
+  "alt": {
+   "en": "Golden dunes at Erg Chebbi",
+   "fr": "Dunes dorées de l'Erg Chebbi"
+  },
+  "cap": {
+   "en": "Erg Chebbi",
+   "fr": "Erg Chebbi"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1489573280374-2e193c63726c",
+   "imageId": "photo-1489573280374-2e193c63726c"
+  }
+ },
+ "dunes-last-light": {
+  "w": 2400,
+  "h": 1590,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsAA4BaJbACdAERF7qRiQAA/dsk+0cu8QSq4FYct78lS6TRyQuw/yvvtXzntzNv+4jCZDeDQ1A5AAA=",
+  "alt": {
+   "en": "The sun setting behind the dunes",
+   "fr": "Le soleil se couche derrière les dunes"
+  },
+  "cap": {
+   "en": "The last light",
+   "fr": "La dernière lumière"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1486314030120-d5ab85fe58cd",
+   "imageId": "photo-1486314030120-d5ab85fe58cd"
+  }
+ },
+ "kasbah-road": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JZgCdMoACLEA7yxJsdHyAANZ4SMhA0YsTXSSVzZVHM3/tlEwpPXEzEQURf19+zoiP+Zz3dyxG+8qmPlWczJ5fdE4MUvmBoLl6NDnyuYeCJhRuYwAAAA==",
+  "alt": {
+   "en": "A mud-brick kasbah beside a desert road",
+   "fr": "Une kasbah en pisé au bord d'une route du désert"
+  },
+  "cap": {
+   "en": "Kasbah road",
+   "fr": "La route de la kasbah"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1761385851212-32af8e79d450",
+   "imageId": "photo-1761385851212-32af8e79d450"
+  }
+ },
+ "camp-under-sky": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsAA4BaJZgCdADdhu9swDBgAP74jE0Zp37b/aLEnKVLbne/NP/S/BgNB5vx55FkMeFCGoDWt+EQ8AA=",
+  "alt": {
+   "en": "Lit tents in the desert under a night sky",
+   "fr": "Des tentes éclairées dans le désert sous un ciel de nuit"
+  },
+  "cap": {
+   "en": "Camp under the sky",
+   "fr": "Camp sous les étoiles"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1613169620329-6785c004d900",
+   "imageId": "photo-1613169620329-6785c004d900"
+  }
+ },
+ "camels-noon": {
+  "w": 2400,
+  "h": 1800,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAwAA4BaJbACdGuAt/8DzsQ9IADLJgWPg4PVD1xQ7j5PrhVOP36oa4UQNEAZ/pEYcfaAv+jC/Fp9jBj7I6/5csYAAA==",
+  "alt": {
+   "en": "Camels crossing an orange dune",
+   "fr": "Des dromadaires traversent une dune orange"
+  },
+  "cap": {
+   "en": "Camels at noon",
+   "fr": "Dromadaires à midi"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1559586616-361e18714958",
+   "imageId": "photo-1559586616-361e18714958"
+  }
+ },
+ "ait-benhaddou": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JaACdMoR3ACWSP3tFthicffIsAAD+nsqNWg7YNp2IA7zXHTrYdjSq1YVLcsZ2vk63csorzP0fXyK+K0VF+UfCxys5aCzmrWz3pZ7yJZsKc0/m5LKTCGP8ukjmm8wNSOtdmjcLRyubjVbAAAA=",
+  "alt": {
+   "en": "Ait Benhaddou among palm trees",
+   "fr": "Aït Ben Haddou parmi les palmiers"
+  },
+  "cap": {
+   "en": "Ait Benhaddou",
+   "fr": "Aït Ben Haddou"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1760727751872-e13d566b9618",
+   "imageId": "photo-1760727751872-e13d566b9618"
+  }
+ },
+ "dune-pink-dawn": {
+  "w": 2400,
+  "h": 3200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCdMoADTqseq8AAAP7THFuKx5u69fAxVj5Ffyx57FemkwDsOXHyt8PjAAAA",
+  "alt": {
+   "en": "Pink light on a smooth dune at dawn",
+   "fr": "Lumière rose sur une dune lisse à l'aube"
+  },
+  "cap": {
+   "en": "6 a.m. pink",
+   "fr": "Rose de 6 h"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1634470943099-29cf2b9d7ca1",
+   "imageId": "photo-1634470943099-29cf2b9d7ca1"
+  }
+ },
+ "dunes-footprints": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJbACdAELUKPaAAD+7f8ZvqCvfriqcTP4D67d53qZWA0ToqsVWjnUC/Ykq3fd3uu3jDInsLofd9wAAAA=",
+  "alt": {
+   "en": "Footprints in the sand at sunset",
+   "fr": "Traces de pas dans le sable au coucher du soleil"
+  },
+  "cap": {
+   "en": "Footprints at sunset",
+   "fr": "Pas au coucher du soleil"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1622489968558-9bf6f30dcb2a",
+   "imageId": "photo-1622489968558-9bf6f30dcb2a"
+  }
+ },
+ "chefchaouen-hill": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQAgCdASoQAAsAA4BaJbACdAYwxMceNaIAAP7t6/TyeZT9/MsUcbW3dbhL2M70/icpfA1V51rk1jRwq8dhyqAbTgw7Zb6ZLBx17ZslaYqCxi2V2DLYUht6/00YNm/AX1/AreH6jBAxQAAA",
+  "alt": {
+   "en": "Blue houses climbing a hillside",
+   "fr": "Des maisons bleues sur une colline"
+  },
+  "cap": {
+   "en": "Chefchaouen from above",
+   "fr": "Chefchaouen vue d'en haut"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1569383746724-6f1b882b8f46",
+   "imageId": "photo-1569383746724-6f1b882b8f46"
+  }
+ },
+ "blue-courtyard": {
+  "w": 2400,
+  "h": 1800,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQAAwAA4BaJbACdADwfQyP9sAA+puLvS/BCWtp4Z6VdVJBsVnU2uJlXGBzZCohsQG6kj3URYyvctc1zgxXDhKsbzigvTLbxx8Ip/+auVu/qrBFIX7fdLl4IIa4BmxAYAA=",
+  "alt": {
+   "en": "A blue courtyard with potted plants",
+   "fr": "Une cour bleue aux plantes en pots"
+  },
+  "cap": {
+   "en": "A courtyard in blue",
+   "fr": "Une cour en bleu"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1564507004663-b6dfb3c824d5",
+   "imageId": "photo-1564507004663-b6dfb3c824d5"
+  }
+ },
+ "blue-steps": {
+  "w": 2400,
+  "h": 3200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoRwAdAc9Nz2CNKvlaFQANrXJ1Zfse0LzwXGI6AipIsC0xRWH8BgM9aZ2TFWSUa2rq3O8+5n08jKN1eY3q1jPDEdKO1NYlg0aLwJBHzcBzrvEiSy9tHuvlPRUDoqyQMbf/O8qPpSTkcZlomM92rfriUAAAA=",
+  "alt": {
+   "en": "Blue steps lined with baskets and hats",
+   "fr": "Des marches bleues bordées de paniers et de chapeaux"
+  },
+  "cap": {
+   "en": "Stairs to the market",
+   "fr": "L'escalier du marché"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1538600838042-6a0c694ffab5",
+   "imageId": "photo-1538600838042-6a0c694ffab5"
+  }
+ },
+ "blue-town": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJbACdAYuRzpnOvGAAPuwEqpkXqYk/CrQd6s610wEDaGX6v203mgRxY3IfKiRNJK3DLv3S3kZoin5Ul8E81vta7sPwxiHf5eAAA==",
+  "alt": {
+   "en": "A view over a blue town",
+   "fr": "Vue sur une ville bleue"
+  },
+  "cap": {
+   "en": "The blue town",
+   "fr": "La ville bleue"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1770373815846-c4758cfe5e98",
+   "imageId": "photo-1770373815846-c4758cfe5e98"
+  }
+ },
+ "blue-oranges": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABwBQCdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR4KGAbyB5AAG6zWece6k+PP70qWtyAAPjbv/k2BuLOoiZr0y9STYDUuvRyOu4iPG0wZTB6zdQpZ5IIENdQCzBe+brtOrg7mLwBy1qXpRwgxWIfGjxa81fVhK+Hxw7zKU/ZFKXmIaw0nuYvbXzhJzX3ZI/9IRQXJ8mj8LNrMpG/6Pd/f0HDyi77F0qB+f/8hX6GIn98qBxES+EQlcmxkz2QAAA=",
+  "alt": {
+   "en": "Oranges hanging above a blue alley",
+   "fr": "Des oranges suspendues au-dessus d'une ruelle bleue"
+  },
+  "cap": {
+   "en": "Oranges and blue paint",
+   "fr": "Oranges et peinture bleue"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1730581822492-8a55ce0b7fde",
+   "imageId": "photo-1730581822492-8a55ce0b7fde"
+  }
+ },
+ "blue-alley": {
+  "w": 2400,
+  "h": 3200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoR3ABDDrLlujFVUAPz/a4HhXKJas2HvhcTTZDlk6mgcebHkhG+tAtFdrf/P26vHYbBLgZk9k1IsRBdix54csZ6J2XPCFCYTCrjRQMi8qiBlifcpauXV1ExBwDanc1iePTkkkIB7Q5zN/nb4Z3BiqpXvWo8KwtA8Ob+AAA==",
+  "alt": {
+   "en": "A narrow blue alley with hanging cloth",
+   "fr": "Une ruelle bleue étroite aux tissus suspendus"
+  },
+  "cap": {
+   "en": "Alley light",
+   "fr": "Lumière de ruelle"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1762538190384-c78b301be187",
+   "imageId": "photo-1762538190384-c78b301be187"
+  }
+ },
+ "blue-staircase": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdABjumVpzQJtSGVLNgAD+r2Q9oCnotJkZ39WI0uxVFaM7iM64uSEFalk0zZ/l+vHyZIII3QFzoKpy+s6qyllX4MFeWCooacB/7S5/I9q1MD/MyCETqg47qwu0M89zZUoO0FSwKf/cKnRU4/8+/BMIrTC8Tdr9s3GvKZs+17WCuS2pbMfHpOk0MJs977eDUg+epkFnC0AA",
+  "alt": {
+   "en": "A long blue staircase between painted walls",
+   "fr": "Un long escalier bleu entre des murs peints"
+  },
+  "cap": {
+   "en": "The long staircase",
+   "fr": "Le long escalier"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1699424495001-4996a2fe67f6",
+   "imageId": "photo-1699424495001-4996a2fe67f6"
+  }
+ },
+ "bus-below-hills": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoQABgAPu1kqk4ppaQiMAgBMB2JbACdMoMljEHvAfDGKNXMqgAA97CZFnwRNr5F4N3fYxYCBx7L1RSrWVYaBXJ0NzqMJu8+qd8WM1+wguj/tnTautYKucM6sB9Y8er1+8XgrDnM2JMG2Del1N3y7sCvuMRm/32E1pdVta890wMXYHTmqAlfBCUz2p7UAA==",
+  "alt": {
+   "en": "An old bus parked on a dry plain below green hills",
+   "fr": "Un vieux bus garé sur une plaine sèche au pied de collines vertes"
+  },
+  "cap": {
+   "en": "Parked below the hills",
+   "fr": "Garé au pied des collines"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1634666718912-152500021e9d",
+   "imageId": "photo-1634666718912-152500021e9d"
+  }
+ },
+ "bus-snow": {
+  "w": 2400,
+  "h": 3593,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZgCdMoRwABS4Dnc8IgI5ewAA1DrjnHC0olDIwXE9pr1H0X19itChTRMH+vSYE2lrB0k5D1lbfHk0AECt0HHZAt+Q71mZVzOfOTpXShpk+29knHhksal7QAA=",
+  "alt": {
+   "en": "An old bus beneath snow-capped mountains",
+   "fr": "Un vieux bus sous des montagnes enneigées"
+  },
+  "cap": {
+   "en": "Snow behind us",
+   "fr": "La neige derrière nous"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1683130462336-6a3ccbddb702",
+   "imageId": "photo-1683130462336-6a3ccbddb702"
+  }
+ },
+ "galley-stairs": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUGSx/UxLH5BeEB7PURDZngAA+N+7bC/TXPaT/jbtpgX1X2vEwAXDjbrMjQ9wu/KJP8EFSRlX+5ITH+MjQVw0WLDa3nqN7KeZWc4UU/EN2RRCJ9XeubzfhNHB9aIwfiLsrpQVDJ5n+LSBjVpS9LsVV6c9yh6xdzX4vJQYMGpKUQSm6aBIyFFvg+JCUmrMFKKu3ig5o7Hm8851WRS0AAA=",
+  "alt": {
+   "en": "A galley with white tiles and wooden stairs inside a bus",
+   "fr": "Une cuisine carrelée de blanc et un escalier en bois dans un bus"
+  },
+  "cap": {
+   "en": "The galley",
+   "fr": "La cuisine"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1632969718283-db98b1225c44",
+   "imageId": "photo-1632969718283-db98b1225c44"
+  }
+ },
+ "bus-aisle": {
+  "w": 2400,
+  "h": 3200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoQABUAPu1iqU2ppaQiMAgBMB2JQBWAMZFcJ/Z1uc1KrcJwF6oAAP7pKEXdzvJqbi6h745ve20lSSumuq4phj7pbjbR5VF4KhXcq+oqdmQFHy0dbh9iohjnp+ug0PNfn4TW6Vnk5KZvVVqZd139Df1u8pfperDupTYXuD2CiyiWtRxNzrYvLHulmLsAAA==",
+  "alt": {
+   "en": "The long aisle of a bus with a wooden floor",
+   "fr": "Le long couloir d'un bus au plancher en bois"
+  },
+  "cap": {
+   "en": "The long aisle",
+   "fr": "Le long couloir"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1666817779706-1fb8b050c2b1",
+   "imageId": "photo-1666817779706-1fb8b050c2b1"
+  }
+ },
+ "bus-nook": {
+  "w": 2400,
+  "h": 3200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZQC/OCPtydutjbRWAAD+7A4SvYn/bPBONckZWrxLbU1WKrN6aXk6JNzLgngNO83gfyaNELoqrGlm9RLdKk/VEAP+su1XigWlR8w53FDlsCCJ42CoEVfP1IjMMAAA",
+  "alt": {
+   "en": "A reading nook inside a converted bus",
+   "fr": "Un coin lecture dans un bus aménagé"
+  },
+  "cap": {
+   "en": "Reading nook",
+   "fr": "Coin lecture"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1720325835679-29fbefe864ba",
+   "imageId": "photo-1720325835679-29fbefe864ba"
+  }
+ },
+ "bus-dusk": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYwC/OBs2fif06QJI6twAAMqR4csFCR9gR9X/Nyqr8NuTD2D9URrvw5LvVA2xxDrYb8mrU+rQF5ZqfW8lpYoZYAA=",
+  "alt": {
+   "en": "A bus parked at dusk under a soft sky",
+   "fr": "Un bus garé au crépuscule sous un ciel doux"
+  },
+  "cap": {
+   "en": "Dusk stop",
+   "fr": "Arrêt du soir"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1666202943982-fe8e10c910e9",
+   "imageId": "photo-1666202943982-fe8e10c910e9"
+  }
+ },
+ "camp-shore": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJbACdAD0FuajdYAA/vFPMce6xw4F9mpNEw2eSGC7V+a/I/PoAbhTKofngMBq1fjCUrjAx/YAE3hDBe6fWwricAA=",
+  "alt": {
+   "en": "A vehicle and a tent beside a campfire",
+   "fr": "Un véhicule et une tente près d'un feu de camp"
+  },
+  "cap": {
+   "en": "Camp by the shore",
+   "fr": "Camp au bord de l'eau"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1714229727637-a5d2520320a0",
+   "imageId": "photo-1714229727637-a5d2520320a0"
+  }
+ },
+ "campfire-rock": {
+  "w": 2400,
+  "h": 1531,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAQCdASoQAAoAA4BaJbACdADdlO9AAM3uiOJUj80XJhk47uaNZ21KGMSRx7f7a+ZAC2mwRT0OJIu1eez+bSaER/uavbKgVyO/1j46lHNivtRmAAA=",
+  "alt": {
+   "en": "A fire burning beneath a rock at night",
+   "fr": "Un feu sous un rocher la nuit"
+  },
+  "cap": {
+   "en": "Fire under the rock",
+   "fr": "Feu sous le rocher"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1696347826892-8012bbaa55f9",
+   "imageId": "photo-1696347826892-8012bbaa55f9"
+  }
+ },
+ "tent-night": {
+  "w": 2400,
+  "h": 1601,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAgCdASoQAAsAA4BaJYgCdAEPAIGKM5QAAP7wvU8DpzqjQ8cDmnr3WRWuIpgeGbq+GqBgAAA=",
+  "alt": {
+   "en": "A green tent glowing under the stars",
+   "fr": "Une tente verte qui brille sous les étoiles"
+  },
+  "cap": {
+   "en": "Tent night",
+   "fr": "Nuit sous la tente"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1609788063095-d71bf3c1f01f",
+   "imageId": "photo-1609788063095-d71bf3c1f01f"
+  }
+ },
+ "stars-camp": {
+  "w": 2400,
+  "h": 1389,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAkAA4BaJbACdH8AF8f8XjqAAAD+9tSArOp4aB1Dyx1/brEoSgDlkSJOkzOARIG0C4Q/u3FPdATYvoAwQAAA",
+  "alt": {
+   "en": "People around a campfire under the Milky Way",
+   "fr": "Des gens autour d'un feu sous la Voie lactée"
+  },
+  "cap": {
+   "en": "Stars over camp",
+   "fr": "Étoiles sur le camp"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1691518039261-350bd2190174",
+   "imageId": "photo-1691518039261-350bd2190174"
+  }
+ },
+ "marrakech-atlas": {
+  "w": 2400,
+  "h": 1596,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAsAA4BaJZgCdADwSTg6nvAAAPzLvURgAMyRjZqQ8eVNvAPir49a/Cwzf3imVeOPix3RMAA=",
+  "alt": {
+   "en": "The Koutoubia minaret with the Atlas behind",
+   "fr": "Le minaret de la Koutoubia devant l'Atlas"
+  },
+  "cap": {
+   "en": "Marrakech and the Atlas",
+   "fr": "Marrakech et l'Atlas"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1597212618440-806262de4f6b",
+   "imageId": "photo-1597212618440-806262de4f6b"
+  }
+ },
+ "souk-lanterns": {
+  "w": 2400,
+  "h": 3598,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABQilLfy134GUAA/sINPOKNNA+EfVtwlMrgMhw3hBtSj9NB4I/haQUVzZuDoKfkdQL3l7JsLEnf+ZA0G0R7HyCS/wYoycqDb1/slUduGvNdc3Zv1x++mMSsFB/dlIIwDn0vJQy/CIhiVgM79pcn81vACqyOr96rMUbqLEYAAAA=",
+  "alt": {
+   "en": "A souk lit by hanging lanterns",
+   "fr": "Un souk éclairé par des lanternes suspendues"
+  },
+  "cap": {
+   "en": "Lantern souk",
+   "fr": "Le souk aux lanternes"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1771148886150-fe1784951a68",
+   "imageId": "photo-1771148886150-fe1784951a68"
+  }
+ },
+ "spice-stall": {
+  "w": 2400,
+  "h": 4270,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBACdASoQABwAPu1iqU2ppaQiMAgBMB2JbACdMoR3BtAUfoizfKY6O8zLorwA/trHdOcW+q5v7gBY5Db2zREWtvEBa0QtICUJ2WukvuxK5OwQECw2hWbV7D4hROYql3YWmpD52aKzmX9BaL36SuFuvsM02KQnxhdvJ5zNOkjt44GCI1JLzu2b0f6eltFh1H6gdZZG/npHfdG7BAcq/U2yw2oclickl8+vJJcPSZdbuq9W4yFSOSOV7hU0CE3rDN10KrEC9tcreDUFGx4ePUsfRgAAAA==",
+  "alt": {
+   "en": "A market stall of colourful spices",
+   "fr": "Un étal d'épices colorées au marché"
+  },
+  "cap": {
+   "en": "Spice stall",
+   "fr": "Étal d'épices"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1758745464235-ccb8c1253074",
+   "imageId": "photo-1758745464235-ccb8c1253074"
+  }
+ },
+ "market-colours": {
+  "w": 2400,
+  "h": 3200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoR3ABzRveHUtVUd9EgA9qN7gCCy6AsTOedpN8Hwd3j6zwuK87WUjgQ7wcFbWWo+Tu2A9HW0KmlYFM+xA1WM4rAAxPu+RMJG5HjeyvcZJH6tM54CfWzfrpD8atloqF8MJPdcpmwXs6eRaQ0TBSoG9BYwqejbb2xj3YA7gf2oda452nxZ/GjwFSdaxXUu3yeHfgAAAA==",
+  "alt": {
+   "en": "Baskets of spices and dried flowers in a market",
+   "fr": "Des paniers d'épices et de fleurs séchées au marché"
+  },
+  "cap": {
+   "en": "Market colours",
+   "fr": "Couleurs du marché"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1580746738099-1cb74f972feb",
+   "imageId": "photo-1580746738099-1cb74f972feb"
+  }
+ },
+ "zellige-doorway": {
+  "w": 2400,
+  "h": 3638,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdL1yBTo9H+RJYfJsljFYA4m6GT5Bt6Czzt5oWGZdwvcnSpGuxNDErY5+tTWSNAzwST3tu4Ad4Dcr/Alj4Kid3e/DEp/FPOCvvNsfOCh3Ei44OQmVH5KUpToXZh1dMrO2pgAA=",
+  "alt": {
+   "en": "A tiled doorway with carved stone",
+   "fr": "Une porte ornée de zelliges et de pierre sculptée"
+  },
+  "cap": {
+   "en": "Zellige doorway",
+   "fr": "Porte en zellige"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1762380371792-9a94903663ca",
+   "imageId": "photo-1762380371792-9a94903663ca"
+  }
+ },
+ "brick-arches": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwACxQ6A8+ZzQ4iNhSAAD+b533OLPUqZ5NeCCuHyNmUMPjSJU33iJLdHerTc13tCbjkQjrDkxxI8JXKdLfmQWmFcZ1JwSm7Ji+zVNySmRXtq/aocj96i7Rc3Wbft8pXny+DAE3zNf2lusUQgAAAA==",
+  "alt": {
+   "en": "A corridor of red brick arches",
+   "fr": "Un couloir d'arches en brique rouge"
+  },
+  "cap": {
+   "en": "Arches at noon",
+   "fr": "Arches de midi"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1549140600-78c9b8275e9d",
+   "imageId": "photo-1549140600-78c9b8275e9d"
+  }
+ },
+ "beads-market": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdMoACgFsjtpvhL267tKAAAP6rjnj/3KvvtLoSmiLkSnPQRtMNLF4eJ4/aw2+Maky36p+alYRT2jbdwVstEYB+KLLamfnnXEfe3Z9oMLQQvdzal3xPfkV5lzL9j06HYbYrfU0eK5wq547QaFXfQ7ngobezU9CzddHACife1agZfe8zbQAA",
+  "alt": {
+   "en": "Beads hanging in a market stall",
+   "fr": "Des perles suspendues dans un étal"
+  },
+  "cap": {
+   "en": "Beads and bargains",
+   "fr": "Perles et bonnes affaires"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1760726744447-97f9d190a701",
+   "imageId": "photo-1760726744447-97f9d190a701"
+  }
+ },
+ "kasbah-awnings": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJbACdADp/ujUTbfj8AD+742Qfzk1DfmZmi6ZP0RswIuYjpY316wzjrYBYqrTb2TahMI9bhSWUfufFEQY1wL33u3upL0t7+YAiN9ZZLXk7t45sCAAAA==",
+  "alt": {
+   "en": "Teal awnings and rugs in a kasbah lane",
+   "fr": "Des auvents turquoise et des tapis dans une ruelle de kasbah"
+  },
+  "cap": {
+   "en": "Awnings and rugs",
+   "fr": "Auvents et tapis"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1536237717235-0acadb345d8c",
+   "imageId": "photo-1536237717235-0acadb345d8c"
+  }
+ },
+ "atlas-ridge": {
+  "w": 2400,
+  "h": 1800,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQAAwAA4BaJbACdGuAAsPLYsZmU0AA/sB79UVzyVxi9el5ISIpIZHf7UDq+SUWEC+aF7u4WfecyoHyeaJQoi6cgShzy0S1/x8gqqgA/Z8B+fTuw2UqZTYA",
+  "alt": {
+   "en": "Red ridges of the High Atlas",
+   "fr": "Des crêtes rouges du Haut Atlas"
+  },
+  "cap": {
+   "en": "Atlas ridge",
+   "fr": "Crête de l'Atlas"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1604569251410-025ed59f126a",
+   "imageId": "photo-1604569251410-025ed59f126a"
+  }
+ },
+ "snow-village": {
+  "w": 2400,
+  "h": 4265,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdMoMxjBAKAq7JPl3V4k1v1ulYAP73Bt5eaDESRXDAskDJ4GHWo/p84inNWIfRAl/eA7wZKCINWKmPabaHV/xIkb/kNC67ab9SiLtsuyni+F9saD7KCzO63JVEfjnEZ4FaUlIxc9L4kop/WsPu/n2HE55nTaTaQluhMKRMAAAA",
+  "alt": {
+   "en": "Snow above a mountain village",
+   "fr": "De la neige au-dessus d'un village de montagne"
+  },
+  "cap": {
+   "en": "Snow over the village",
+   "fr": "Neige sur le village"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1766680460144-56a2937a5433",
+   "imageId": "photo-1766680460144-56a2937a5433"
+  }
+ },
+ "first-snow": {
+  "w": 2400,
+  "h": 3200,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdH8BDgCbfS3qTlHp5NIViQAD+1ic51lrqv2Rded+91IH5/NjoVnhs0vJVTqeMEwIIs7/s1eyA+79+LhKU/PUB+l2BK5bu0RnH2VMArwsalvxy+QHHijKGUF5X26hA3Qff+QKDC9nLD2HB7pIooX/1KYiQjvudRmCsuAAAAA==",
+  "alt": {
+   "en": "Snow on a mountain slope under clouds",
+   "fr": "De la neige sur un versant sous les nuages"
+  },
+  "cap": {
+   "en": "First snow",
+   "fr": "Première neige"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1661164358039-d4391fcc96d5",
+   "imageId": "photo-1661164358039-d4391fcc96d5"
+  }
+ },
+ "palm-town": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJZACdAD0LCW26QAA/rXuQwBmP0AY+2o+5KU2bH6S+VOmN9gWHYUkf1ZdzIOe/smCSev6Dg/tppJgoCaZ3qbyuAAAAA==",
+  "alt": {
+   "en": "A palm oasis town below a dry plateau",
+   "fr": "Une oasis de palmiers au pied d'un plateau sec"
+  },
+  "cap": {
+   "en": "A palm town",
+   "fr": "Une ville de palmiers"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1766084799588-cbdd92eee701",
+   "imageId": "photo-1766084799588-cbdd92eee701"
+  }
+ },
+ "river-valley": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJbACdAEVSjtH7fzSGAD9/HrYtiyf1+nTzqLstC0gpuawv2Xnq+sK856Ty5KwvrdEBeUEWI3PouYWXFr9SgCaAAA=",
+  "alt": {
+   "en": "A river valley with mud-brick villages",
+   "fr": "Une vallée avec des villages en pisé"
+  },
+  "cap": {
+   "en": "River valley",
+   "fr": "La vallée"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1766084799223-2277e074361a",
+   "imageId": "photo-1766084799223-2277e074361a"
+  }
+ },
+ "essaouira-ramparts": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAsAA4BaJYwCdH8AGCYoe+gLAADN7WK+yveHKeS4eLeMj+X/c68n4St6DJx1p0RNHW3kh3i9IcYihG2u0FbAAAA=",
+  "alt": {
+   "en": "Old ramparts above the Atlantic",
+   "fr": "Les vieux remparts au-dessus de l'Atlantique"
+  },
+  "cap": {
+   "en": "Ramparts",
+   "fr": "Les remparts"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1743963790208-07ce117cdfc6",
+   "imageId": "photo-1743963790208-07ce117cdfc6"
+  }
+ },
+ "blue-boats": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAsAA4BaJbACdEf/i1185k+aK0lgAP21jAj/7cclUGqD1zrbQpg13y/eMr4oTDOpIsbo4L6Uz2Jpj88+LvfMR+SCzGj4I6an67+jMRiScg0MJkQN1+0HUwAAAA==",
+  "alt": {
+   "en": "Blue fishing boats packed in a harbour",
+   "fr": "Des bateaux de pêche bleus serrés dans un port"
+  },
+  "cap": {
+   "en": "Blue boats",
+   "fr": "Bateaux bleus"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1565985482571-03a42ea59d80",
+   "imageId": "photo-1565985482571-03a42ea59d80"
+  }
+ },
+ "old-fort": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAsAA4BaJagCdAD5/bXPXAAA/mfbruMDpHDI9U5YDW3Xk+c2sDkFTmVnyorf9vQqlZ/wSBjabuzB0bwp7nBYb/vPBTdL6Lgq8mbBQYhleBoG7Nny7GjTeCaAAA==",
+  "alt": {
+   "en": "An old stone fort beside the water",
+   "fr": "Un vieux fort en pierre au bord de l'eau"
+  },
+  "cap": {
+   "en": "The old fort",
+   "fr": "Le vieux fort"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1624802746702-60ca95bdb605",
+   "imageId": "photo-1624802746702-60ca95bdb605"
+  }
+ },
+ "camels-kasbah": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAsAA4BaJaACdGuAAsQ0u06XgAD+1caN5NfmeKR2tuyVXSaK4SUvK8Q+bXriqDxNVztAaMoqf4AfXAXh/+8eHlW28c6Gcbh1/FrLWMYJ+N1E5QAAAA==",
+  "alt": {
+   "en": "Camels resting before a kasbah",
+   "fr": "Des dromadaires au repos devant une kasbah"
+  },
+  "cap": {
+   "en": "Camels at the kasbah",
+   "fr": "Dromadaires à la kasbah"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1763146742150-0dc401217fb5",
+   "imageId": "photo-1763146742150-0dc401217fb5"
+  }
+ },
+ "valley-kasbahs": {
+  "w": 2400,
+  "h": 1472,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAoAA4BaJaACdAERBZhM0HMwAP7oUbDvHWIU539SqKEuCqWgJ3LkoTVkqfPLA8yjkZjdilso6jafV6Imr5bMb2/C883GkHiAAAAA",
+  "alt": {
+   "en": "A valley of kasbahs below the mountains",
+   "fr": "Une vallée de kasbahs au pied des montagnes"
+  },
+  "cap": {
+   "en": "The valley below",
+   "fr": "La vallée en contrebas"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1527960299979-ae13298358b6",
+   "imageId": "photo-1527960299979-ae13298358b6"
+  }
+ },
+ "palms-mud-brick": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbACdAEPhTMeqxdAAP7t4YP1/Aa0zeaXbm3pyIFTnjqhOj8jFBeOV+18oZqugUteeQS8h75Edq4OY7jOBW9l89X8o5sRoGqXwbnp7kAAAA==",
+  "alt": {
+   "en": "A mud-brick village among palms",
+   "fr": "Un village en pisé parmi les palmiers"
+  },
+  "cap": {
+   "en": "Palms and mud brick",
+   "fr": "Palmiers et pisé"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1627895455412-9d4bcf481378",
+   "imageId": "photo-1627895455412-9d4bcf481378"
+  }
+ },
+ "rugs-roofs": {
+  "w": 2080,
+  "h": 3120,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCw7YwmyQAys/sGy5Sr9pYAAP7MT3jhT2Zy2HLV2vPs/4/kBItj1vpd1sOlUIocrVFJEjDXNL1xC63jVU7jWiyiTFXjm+gyva34OEFmcNKbaORH9HRHNCPjGvM5o/Rxxvwj87v8nKhLfO6+heSjRftM/95CHbvpXGBTm0l5HdOE0MaWQAAA",
+  "alt": {
+   "en": "Colourful rugs laid out on kasbah roofs",
+   "fr": "Des tapis colorés étendus sur les toits d'une kasbah"
+  },
+  "cap": {
+   "en": "Rugs on the roofs",
+   "fr": "Tapis sur les toits"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1757009400874-7566ad9c4bcd",
+   "imageId": "photo-1757009400874-7566ad9c4bcd"
+  }
+ },
+ "mint-tea": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwAgCdASoQAAsAA4BaJZgCdAYvDF9szrpKgAD+wgT4uEo9ExvHTBnBAG6n7l+E5y9waj7M5UH23/MMSL9kBiIf7fnWoR/3UN3dJ9ajRw71sktsxNCZ9oM0KxdWdm1G/l2HrvwXfs5I4jVzeyQSQRHIEAA=",
+  "alt": {
+   "en": "Glasses of mint tea on saucers",
+   "fr": "Des verres de thé à la menthe sur des soucoupes"
+  },
+  "cap": {
+   "en": "Mint tea",
+   "fr": "Thé à la menthe"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1567708415681-d1d249e182eb",
+   "imageId": "photo-1567708415681-d1d249e182eb"
+  }
+ },
+ "pouring-tea": {
+  "w": 2400,
+  "h": 3600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDE33gGyfOzipDcWEHbZMb0IHiIgAD+6IkmqDFbVA6Si9PPUtQrnzF302cs34PfNKpxP7La+mDOl8aCEYZG3hRjrmrLfIkYaKQPk6w4RBgdqzkc0IhT5TM5Ivu6lnrR3h5iFCPhAxNp6zKWJrJfqkU33/ucBiLsAAAA",
+  "alt": {
+   "en": "Tea poured from a teapot into a glass",
+   "fr": "Du thé versé d'une théière dans un verre"
+  },
+  "cap": {
+   "en": "Pouring tea",
+   "fr": "Le service du thé"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1541168350939-a118c5c13b4d",
+   "imageId": "photo-1541168350939-a118c5c13b4d"
+  }
+ },
+ "camels-beach": {
+  "w": 2400,
+  "h": 1600,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJZACdGuAArfy3MarEAD+wA1LQRVh0qQbYIsWKD9AyyLIK2L06sucQwci9hngXuvfRpqzfWaI+2ZCCmmHHG4YVB4NcwAA",
+  "alt": {
+   "en": "Camels resting on a beach",
+   "fr": "Des dromadaires au repos sur une plage"
+  },
+  "cap": {
+   "en": "Camels on the beach",
+   "fr": "Dromadaires sur la plage"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1613057157282-cc3cbe630b26",
+   "imageId": "photo-1613057157282-cc3cbe630b26"
+  }
+ },
+ "old-town-lane": {
+  "w": 2400,
+  "h": 4278,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JaACdMoR3ABxsNUZ/Y7ac9qo3VYAA/q0lUw2Qy7jBDylX0905ExB8ljFJse4rZUfPs2sD9pWBhFSl3P85J8cC3CMNUPLinM2aEZ99XEGXRwfqXfruCWbgL3k6vwXiF7l+HYqSVRWNhbSwDSM8XTu5JfPEZpG3oR0Sfji7CP814TZtgMMyLVIAZinXb92+MbgAAA==",
+  "alt": {
+   "en": "A lane in an old town with a donkey",
+   "fr": "Une ruelle d'une vieille ville avec un âne"
+  },
+  "cap": {
+   "en": "Morning in the lane",
+   "fr": "Matin dans la ruelle"
+  },
+  "credit": {
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/1528657249085-c569d3c869e4",
+   "imageId": "photo-1528657249085-c569d3c869e4"
+  }
+ }
+}

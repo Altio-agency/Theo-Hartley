@@ -1,0 +1,119 @@
+@use '../abstracts' as *;
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block-start: clamp(4rem, 3rem + 5vw, 7.5rem);
+}
+
+.section--flush {
+  padding-block-start: 0;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(color(grid) 1px, transparent 1px), linear-gradient(90deg, color(grid) 1px, transparent 1px);
+  background-size: 3rem 3rem;
+  border-block-end: 1px solid color(border);
+}
+
+.page-head {
+  padding-block: clamp(3rem, 2rem + 4vw, 5rem) clamp(3rem, 2rem + 4vw, 5.5rem);
+}
+
+.stack {
+  @include flex-col(space(5));
+}
+.stack--lg {
+  @include flex-col(space(10));
+}
+.stack--sm {
+  @include flex-col(space(3));
+}
+
+.split {
+  display: grid;
+  gap: clamp(2rem, 1rem + 4vw, 5rem);
+  align-items: start;
+  @include mq(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  &--wide-left {
+    @include mq(lg) {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    }
+  }
+  &--wide-right {
+    @include mq(lg) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    }
+  }
+  &--aside {
+    @include mq(lg) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 28rem);
+    }
+  }
+  &--center {
+    align-items: center;
+  }
+}
+
+.cols-2,
+.cols-3,
+.cols-4 {
+  display: grid;
+  gap: space(5);
+}
+.cols-2 {
+  @include mq(sm) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.cols-3 {
+  @include mq(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @include mq(lg) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.cols-4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  @include mq(lg) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.row-between {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: space(6) space(10);
+}
+
+.inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: space(3) space(6);
+}
+
+.section-head {
+  @extend .row-between;
+  margin-block-end: clamp(2rem, 1rem + 3vw, 3.5rem);
+  > p {
+    max-width: 22rem;
+    color: color(muted);
+  }
+}
+
+.tail {
+  // wrapper for long reading text
+  max-width: 52rem;
+}

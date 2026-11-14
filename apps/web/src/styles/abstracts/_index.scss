@@ -1,0 +1,4 @@
+// Every module and partial starts with:  @use "@/styles/abstracts" as *;   (or the relative path)
+// Tokens are CSS custom properties (see base/_root.scss). These helpers keep raw values out of components.
+@forward "functions";
+@forward "mixins";

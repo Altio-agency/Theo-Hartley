@@ -1,0 +1,63 @@
+// Design tokens. To rebrand, change the colours and fonts here (and src/data/brand.config.ts for names and numbers).
+:root {
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans Variable', 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --c-page: #e9eef4;
+  --c-surface: #ffffff;
+  --c-surface-2: #e9eef4;
+  --c-text: #0a1230;
+  --c-muted: #515c76;
+  --c-border: #0a1230;
+  --c-line: #c5cedf;
+  --c-accent: #2336c7;
+  --c-accent-text: #2336c7;
+  --c-on-accent: #ffffff;
+  --c-lime: #d6f25b;
+  --c-on-lime: #0a1230;
+  --c-inverse: #0a1230;
+  --c-inverse-2: #111b45;
+  --c-on-inverse: #ffffff;
+  --c-inverse-line: #2a3566;
+  --c-inverse-muted: #9aa6d6;
+  --c-danger: #c8321f;
+  --c-highlight: #f4f8d9;
+  --c-shadow: #2336c7;
+  --c-shadow-ink: #0a1230;
+  --c-grid: rgba(10, 18, 48, 0.07);
+  --c-field: #ffffff;
+
+  --gutter: clamp(1.25rem, 0.6rem + 4.6vw, 5rem);
+  --container: 90rem;
+  --header-h: 5rem;
+  color-scheme: light;
+}
+
+// Dark theme: only colours change. Toggle with data-theme="dark" on <html> (see ThemeToggle).
+:root[data-theme='dark'] {
+  --c-page: #0a1020;
+  --c-surface: #121a36;
+  --c-surface-2: #0e1630;
+  --c-text: #eef1fa;
+  --c-muted: #a8b2d2;
+  --c-border: #4a5791;
+  --c-line: #2a3566;
+  --c-accent: #4d63f0;
+  --c-accent-text: #9dabff;
+  --c-on-accent: #ffffff;
+  --c-lime: #d6f25b;
+  --c-on-lime: #0a1230;
+  --c-inverse: #060b1c;
+  --c-inverse-2: #0f1738;
+  --c-on-inverse: #eef1fa;
+  --c-inverse-line: #2a3566;
+  --c-inverse-muted: #9aa6d6;
+  --c-danger: #ff7a68;
+  --c-highlight: #1b2440;
+  --c-shadow: #4d63f0;
+  --c-shadow-ink: #000000;
+  --c-grid: rgba(238, 241, 250, 0.06);
+  --c-field: #0e1630;
+  color-scheme: dark;
+}

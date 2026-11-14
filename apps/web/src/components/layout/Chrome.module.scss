@@ -1,0 +1,441 @@
+@use '../../styles/abstracts' as *;
+
+.topbar {
+  background: color(accent);
+  color: color(on-accent);
+  font-family: var(--font-mono);
+  font-size: rem(11);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  @include mq(md) {
+    font-size: rem(12);
+  }
+}
+.topbarInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(4);
+  min-height: 2.625rem;
+  padding-block: space(2);
+}
+.topbarLead {
+  display: flex;
+  align-items: center;
+  gap: space(2);
+}
+.topbarMid {
+  display: none;
+  @include mq(lg) {
+    display: block;
+  }
+}
+.topbarLink {
+  color: color(lime);
+  font-weight: 500;
+  text-align: end;
+}
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  background: color(lime);
+  animation: blink 1.6s steps(2, start) infinite;
+  @include reduced-motion {
+    animation: none;
+  }
+}
+@keyframes blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: z(sticky);
+  background: color(page);
+  border-block-end: 1px solid color(border);
+}
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(4);
+  min-height: 4.25rem;
+  @include mq(lg) {
+    min-height: 5.75rem;
+  }
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: space(3);
+  color: color(text);
+  @include focus-ring;
+}
+.logoDark {
+  color: color(on-inverse);
+}
+.logoMark {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: color(accent);
+  color: color(on-accent);
+  @include mq(lg) {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+.logoName {
+  font-family: var(--font-serif);
+  font-size: rem(26);
+  line-height: 1;
+  @include mq(lg) {
+    font-size: rem(34);
+  }
+}
+
+.nav {
+  display: none;
+  @include mq(xl) {
+    display: flex;
+    gap: space(8);
+  }
+}
+.navLink {
+  padding-block: space(2);
+  border-block-end: 2px solid transparent;
+  font-family: var(--font-mono);
+  font-size: rem(13);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  @include focus-ring;
+  @include on-hover {
+    border-color: color(accent);
+  }
+}
+.navOn {
+  color: color(accent-text);
+  font-weight: 500;
+  border-color: color(accent);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: space(3);
+}
+.desktopOnly {
+  display: none;
+  @include mq(xl) {
+    display: block;
+  }
+}
+.iconBtn {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid color(border);
+  background: color(surface);
+  color: color(text);
+  @include focus-ring;
+}
+.menuBtn {
+  @include mq(xl) {
+    display: none;
+  }
+}
+.langs {
+  font-family: var(--font-mono);
+  font-size: rem(13);
+  letter-spacing: 0.1em;
+  color: color(muted);
+}
+.lang {
+  color: color(muted);
+  padding: space(2);
+  @include on-hover {
+    color: color(text);
+  }
+}
+.langOn {
+  color: color(text);
+  font-weight: 500;
+  padding: space(2);
+}
+
+.me {
+  display: flex;
+  align-items: center;
+  gap: space(3);
+  min-height: 3rem;
+  padding-inline-end: space(4);
+  border: 1px solid color(border);
+  background: color(surface);
+  font-family: var(--font-mono);
+  font-size: rem(12);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  @include focus-ring;
+}
+.meMark {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  align-self: stretch;
+  background: color(lime);
+  color: color(on-lime);
+  font-family: var(--font-serif);
+  font-size: rem(24);
+  letter-spacing: 0;
+}
+.meName {
+  max-width: 7rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: z(modal);
+  background: color(page);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  padding-block-end: max(space(6), env(safe-area-inset-bottom));
+}
+.menuTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4.25rem;
+  border-block-end: 1px solid color(border);
+}
+.menuList {
+  display: flex;
+  flex-direction: column;
+  padding-block: space(6);
+}
+.menuLink {
+  padding-block: space(3);
+  border-block-end: 1px solid color(line);
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  line-height: 1.05;
+  @include focus-ring;
+}
+.menuFoot {
+  margin-block-start: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(5);
+}
+
+.footer {
+  margin-block-start: clamp(5rem, 4rem + 5vw, 9rem);
+  padding-block: space(16) space(8);
+  background: color(inverse);
+  color: #c9d0ea;
+}
+.cols {
+  display: grid;
+  gap: space(10);
+  @include mq(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @include mq(lg) {
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: space(12);
+  }
+}
+.aboutText {
+  max-width: 22rem;
+  margin-block-start: space(5);
+}
+.contact {
+  display: grid;
+  gap: space(2);
+  margin-block-start: space(5);
+  a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+.colTitle {
+  margin-block-end: space(4);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(12);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: color(lime);
+}
+.list {
+  display: grid;
+  gap: space(3);
+  a {
+    display: inline-block;
+    padding-block: space(1);
+    @include on-hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+  }
+}
+.small {
+  font-size: rem(16);
+  margin-block-end: space(4);
+}
+.news {
+  display: flex;
+}
+.newsInput {
+  flex: 1;
+  min-width: 0;
+  min-height: 3.25rem;
+  padding-inline: space(4);
+  background: #18224f;
+  border: 0;
+  border-radius: 0;
+  color: #fff;
+  font-size: 1rem;
+  &::placeholder {
+    color: #8e9ac9;
+  }
+}
+.newsBtn {
+  padding-inline: space(5);
+  background: color(lime);
+  color: color(on-lime);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(13);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.joined {
+  margin-block-start: space(3);
+  color: color(lime);
+  font-size: rem(14);
+}
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+  margin-block-start: space(16);
+  padding-block-start: space(5);
+  border-block-start: 1px solid color(inverse-line);
+  font-family: var(--font-mono);
+  font-size: rem(12);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8e9ac9;
+  @include mq(lg) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+.prefs {
+  display: flex;
+  align-items: center;
+  gap: space(4);
+}
+.currency select {
+  min-height: 2.75rem;
+  padding-inline: space(3);
+  background: #18224f;
+  color: #fff;
+  border: 1px solid color(inverse-line);
+  font-family: var(--font-mono);
+  font-size: rem(12);
+}
+.legalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(4);
+  a {
+    padding-block: space(2);
+  }
+}
+.demo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(4);
+  align-items: center;
+  margin-block-start: space(6);
+  font-family: var(--font-mono);
+  font-size: rem(11);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8e9ac9;
+  button,
+  a {
+    color: color(lime);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.cookie {
+  position: fixed;
+  inset-inline: space(3);
+  inset-block-end: max(space(3), env(safe-area-inset-bottom));
+  z-index: z(overlay);
+  display: grid;
+  gap: space(4);
+  padding: space(5);
+  background: color(inverse);
+  color: color(on-inverse);
+  box-shadow: shadow(blue, 8);
+  p {
+    margin-block-start: space(1);
+    font-size: rem(15);
+    color: #c9d0ea;
+  }
+  @include mq(lg) {
+    inset-inline: var(--gutter);
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: space(8);
+  }
+}
+.cookieText b {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(12);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: color(lime);
+}
+.cookieActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(3);
+  :global(.tbtn--line) {
+    color: #fff;
+    border-color: #5a66a0;
+  }
+}
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: z(modal);
+  display: grid;
+  place-items: center;
+  padding: space(4);
+  background: rgb(10 18 48 / 0.7);
+}
+.prefsBox {
+  width: min(100%, 32rem);
+}

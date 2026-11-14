@@ -1,0 +1,419 @@
+@use '../abstracts' as *;
+
+// Boxes, plates (framed photos), tags, notices and dark blocks.
+.box {
+  background: color(surface);
+  border: 1px solid color(border);
+  &--pad {
+    padding: clamp(1.25rem, 1rem + 1.5vw, 2rem);
+  }
+  &--pad-lg {
+    padding: clamp(1.5rem, 1rem + 2.5vw, 3.25rem);
+  }
+  &--blue {
+    box-shadow: shadow(blue, 12);
+  }
+  &--ink {
+    box-shadow: shadow(ink, 10);
+  }
+  &--soft {
+    box-shadow: shadow(ink, 8);
+  }
+  &--highlight {
+    background: color(highlight);
+  }
+  &--dashed {
+    background: transparent;
+    border-style: dashed;
+  }
+}
+
+.ph {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color(border);
+  background: color(line);
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  &--square {
+    aspect-ratio: 1 / 1;
+  }
+  &--portrait {
+    aspect-ratio: 3 / 4;
+  }
+  &--land {
+    aspect-ratio: 3 / 2;
+  }
+  &--wide {
+    aspect-ratio: 16 / 9;
+  }
+  &--hard {
+    box-shadow: shadow(ink, 8);
+  }
+  &--hard-blue {
+    box-shadow: shadow(blue, 12);
+  }
+}
+
+.zoom img {
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  @include reduced-motion {
+    transition: none;
+  }
+}
+.zoom {
+  @include on-hover {
+    img {
+      transform: scale(1.06);
+    }
+  }
+}
+
+.plate {
+  background: color(surface);
+  border: 1px solid color(border);
+  padding: space(3) space(3) 0;
+  &--blue {
+    box-shadow: shadow(blue, 14);
+  }
+  &--ink {
+    box-shadow: shadow(ink, 12);
+  }
+  &__ph {
+    position: relative;
+    overflow: hidden;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+  &__cap {
+    display: flex;
+    justify-content: space-between;
+    gap: space(3);
+    padding: space(3) space(1);
+    @include text(label);
+    font-size: rem(11);
+  }
+}
+
+.tag {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: z(raised);
+  padding: 4px 10px;
+  background: color(lime);
+  color: color(on-lime);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(11);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.notice {
+  display: flex;
+  gap: space(3);
+  align-items: flex-start;
+  padding: space(4) space(5);
+  background: color(lime);
+  color: color(on-lime);
+  border: 1px solid color(border);
+  @include text(label);
+  line-height: 1.6;
+  &::before {
+    content: '\25A0';
+    flex: none;
+  }
+}
+
+.inverse {
+  background: color(inverse);
+  color: color(on-inverse);
+  .muted {
+    color: color(inverse-muted);
+  }
+  .eyebrow {
+    color: color(inverse-muted);
+  }
+  .display-1 em,
+  .display-2 em,
+  .display-3 em,
+  .title em {
+    color: color(lime);
+  }
+}
+.blue-block {
+  background: color(accent);
+  color: color(on-accent);
+  .muted,
+  .eyebrow {
+    color: #c3cbf5;
+  }
+  .display-1 em,
+  .display-2 em,
+  .display-3 em,
+  .title em {
+    color: color(lime);
+  }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: space(2);
+  padding: 5px 11px;
+  background: color(surface);
+  color: color(text);
+  border: 1px solid color(border);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(11);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  &--lime {
+    background: color(lime);
+    color: color(on-lime);
+    border-color: color(border);
+  }
+  &--blue {
+    background: color(accent);
+    color: color(on-accent);
+    border-color: color(accent);
+  }
+  &--ink {
+    background: color(inverse);
+    color: color(on-inverse);
+    border-color: color(inverse);
+  }
+  &--danger {
+    color: color(danger);
+    border-color: color(danger);
+  }
+  &--mute {
+    color: color(muted);
+    border-color: color(line);
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(2);
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: space(4);
+  background: color(surface);
+  border: 1px solid color(border);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(12);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  @include focus-ring;
+  &[aria-pressed='true'],
+  &[aria-current='true'],
+  &.is-on {
+    background: color(inverse);
+    color: color(on-inverse);
+    border-color: color(inverse);
+  }
+  @include on-hover {
+    border-color: color(accent);
+  }
+}
+
+// Seat meter, bar, toggle
+.seats {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.seat {
+  display: inline-block;
+  width: 0.75rem;
+  height: 1rem;
+  background: color(line);
+  &--free {
+    background: color(accent);
+  }
+  &--mine {
+    background: color(text);
+  }
+  &--dark {
+    background: #3a467f;
+  }
+  &--lime {
+    background: color(lime);
+  }
+}
+
+.bar {
+  position: relative;
+  height: 0.625rem;
+  background: color(line);
+  > i {
+    position: absolute;
+    inset: 0 auto 0 0;
+    background: color(accent);
+  }
+}
+
+.toggle {
+  position: relative;
+  flex: none;
+  width: 3.25rem;
+  height: 1.75rem;
+  border: 1px solid color(border);
+  background: color(surface);
+  &::after {
+    content: '';
+    position: absolute;
+    inset-block-start: 3px;
+    inset-inline-start: 3px;
+    width: 1.25rem;
+    height: 1.25rem;
+    background: color(text);
+    transition: transform 0.2s ease;
+  }
+  &[aria-checked='true'] {
+    background: color(accent);
+    &::after {
+      transform: translateX(1.5rem);
+      background: color(lime);
+    }
+  }
+  @include focus-ring;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid color(border);
+  background: color(surface);
+  @include mq(md) {
+    flex-direction: row;
+  }
+  &__item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: space(3);
+    padding: space(4) space(5);
+    font-family: var(--font-mono);
+    font-size: rem(12);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: color(muted);
+    border-block-end: 1px solid color(border);
+    @include mq(md) {
+      border-block-end: 0;
+      border-inline-end: 1px solid color(border);
+    }
+    &:last-child {
+      border: 0;
+    }
+    b {
+      display: grid;
+      place-items: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      border: 1px solid currentColor;
+      font-weight: 500;
+    }
+    &.is-done {
+      color: color(text);
+      b {
+        background: color(accent);
+        color: color(on-accent);
+        border-color: color(accent);
+      }
+    }
+    &.is-on {
+      background: color(inverse);
+      color: color(on-inverse);
+      b {
+        background: color(lime);
+        color: color(on-lime);
+        border-color: color(lime);
+      }
+    }
+  }
+}
+
+.kv {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: space(4);
+  padding-block: space(3);
+  border-block-end: 1px solid color(line);
+  &:last-child {
+    border-block-end: 0;
+  }
+  &__k {
+    @include text(label);
+    color: color(muted);
+  }
+}
+
+.hint {
+  font-size: rem(14);
+  color: color(muted);
+}
+.error-text {
+  font-size: rem(14);
+  color: color(danger);
+}
+
+// Demo watermark: in the real shop the mark is baked into the preview file by the backend (see docs/BACKEND.md).
+.wm {
+  position: relative;
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='120'%3E%3Ctext x='0' y='70' transform='rotate(-24 95 60)' font-family='monospace' font-size='14' font-weight='700' letter-spacing='2' fill='white' fill-opacity='.55'%3ETH - THEO HARTLEY%3C/text%3E%3C/svg%3E");
+  }
+}
+
+.marquee {
+  overflow: hidden;
+  background: color(inverse);
+  color: color(on-inverse);
+  padding-block: space(4);
+  font-family: var(--font-mono);
+  font-size: rem(13);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  &__track {
+    display: flex;
+    gap: space(12);
+    width: max-content;
+    white-space: nowrap;
+    animation: marquee 60s linear infinite;
+    @include reduced-motion {
+      animation: none;
+    }
+  }
+  b {
+    color: color(lime);
+    font-weight: 400;
+  }
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}

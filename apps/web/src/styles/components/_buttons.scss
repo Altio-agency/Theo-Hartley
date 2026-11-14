@@ -1,0 +1,160 @@
+@use '../abstracts' as *;
+
+// Split button: a label cell plus an arrow cell with a hard offset shadow.
+.btn {
+  --btn-bg: #{color(accent)};
+  --btn-fg: #{color(on-accent)};
+  --btn-arrow-bg: #{color(lime)};
+  --btn-arrow-fg: #{color(on-lime)};
+  --btn-shadow: #{color(shadow-ink)};
+  display: inline-flex;
+  align-items: stretch;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  box-shadow: 6px 6px 0 var(--btn-shadow);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(13);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  max-width: 100%;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  @include focus-ring;
+
+  &__label {
+    display: flex;
+    align-items: center;
+    padding-inline: space(6);
+    min-height: 3.25rem;
+    @include mq(md) {
+      min-height: 3.875rem;
+      padding-inline: space(7);
+    }
+  }
+
+  &__arrow {
+    display: grid;
+    place-items: center;
+    width: 3.25rem;
+    background: var(--btn-arrow-bg);
+    color: var(--btn-arrow-fg);
+    font-size: rem(22);
+    @include mq(md) {
+      width: 3.875rem;
+    }
+  }
+
+  @include on-hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 var(--btn-shadow);
+  }
+  &:active {
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0 var(--btn-shadow);
+  }
+
+  &--ink {
+    --btn-bg: #{color(inverse)};
+    --btn-fg: #{color(on-inverse)};
+    --btn-shadow: #{color(shadow)};
+  }
+  &--lime {
+    --btn-bg: #{color(lime)};
+    --btn-fg: #{color(on-lime)};
+    --btn-arrow-bg: #{color(accent)};
+    --btn-arrow-fg: #{color(on-accent)};
+    --btn-shadow: #{color(shadow)};
+  }
+  &--ghost {
+    --btn-bg: transparent;
+    --btn-fg: #{color(text)};
+    --btn-arrow-bg: transparent;
+    --btn-arrow-fg: #{color(text)};
+    box-shadow: none;
+    border: 1px solid color(border);
+    @include on-hover {
+      transform: none;
+      box-shadow: none;
+      background: color(text);
+      color: color(page);
+    }
+  }
+  &--sm {
+    box-shadow: 4px 4px 0 var(--btn-shadow);
+    font-size: rem(12);
+    .btn__label {
+      min-height: 2.875rem;
+      padding-inline: space(5);
+    }
+    .btn__arrow {
+      width: 2.875rem;
+      font-size: rem(18);
+    }
+  }
+  &--block {
+    display: flex;
+    width: 100%;
+    .btn__label {
+      flex: 1;
+    }
+  }
+  &[aria-disabled='true'],
+  &:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+// Small flat button used in tables and toolbars (44px touch target on phones)
+.tbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding-inline: space(5);
+  background: color(inverse);
+  color: color(on-inverse);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: rem(11);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border: 1px solid color(inverse);
+  @include focus-ring;
+  &--line {
+    background: transparent;
+    color: color(text);
+    border-color: color(border);
+    @include on-hover {
+      background: color(text);
+      color: color(page);
+    }
+  }
+  &--lime {
+    background: color(lime);
+    color: color(on-lime);
+    border-color: color(border);
+  }
+  &--danger {
+    background: transparent;
+    color: color(danger);
+    border-color: color(danger);
+  }
+  &--sm {
+    min-height: 2.25rem;
+    padding-inline: space(3);
+  }
+}
+
+// Header "book" button
+.hbtn {
+  @extend .tbtn;
+  min-height: 3rem;
+  box-shadow: 4px 4px 0 color(shadow);
+  font-size: rem(12);
+  padding-inline: space(6);
+}

@@ -1,0 +1,114 @@
+@use "sass:map";
+
+// Mobile first. Write the phone style first, then add @include mq(lg) { ... }
+$breakpoints: (
+  sm: 40rem,
+  md: 48rem,
+  lg: 64rem,
+  xl: 80rem
+);
+
+@mixin mq($bp) {
+  @media (min-width: map.get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+// Hover effects only on devices that really hover (iPhone taps must not stick)
+@mixin on-hover {
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 3px solid var(--c-accent);
+    outline-offset: 3px;
+  }
+}
+
+@mixin flex-col($gap: 0) {
+  display: flex;
+  flex-direction: column;
+  gap: $gap;
+}
+
+@mixin flex-between($gap: 1rem) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $gap;
+}
+
+@mixin flex-center($gap: 0) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $gap;
+}
+
+// Text styles (fluid between a 390px phone and a 1440px desktop)
+@mixin text($style) {
+  @if $style == display-1 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(3.4rem, 1.9rem + 7vw, 10.5rem);
+    line-height: 0.86;
+    letter-spacing: -0.035em;
+  } @else if $style == display-2 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(2.8rem, 1.6rem + 4.9vw, 7rem);
+    line-height: 0.92;
+    letter-spacing: -0.03em;
+  } @else if $style == display-3 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(2rem, 1.4rem + 2.6vw, 4rem);
+    line-height: 0.96;
+    letter-spacing: -0.02em;
+  } @else if $style == title {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.875rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+  } @else if $style == heading {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(1.4rem, 1.2rem + 0.8vw, 2rem);
+    line-height: 1.08;
+  } @else if $style == lead {
+    font-size: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);
+    line-height: 1.5;
+  } @else if $style == body {
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  } @else if $style == small {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  } @else if $style == label {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  } @else if $style == eyebrow {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: 0.8125rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "theo-hartley-bus-tours",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Front-end template for a small-group tour operator: journeys, booking, photo shop and owner area.",
+  "engines": { "node": ">=22" },
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w @theo/web",
+    "build": "npm run build -w @theo/web",
+    "start": "npm run start -w @theo/web",
+    "typecheck": "npm run typecheck -w @theo/web",
+    "lint": "npm run lint -w @theo/web",
+    "test": "npm run test -w @theo/web",
+    "i18n": "npm run i18n -w @theo/web",
+    "leaks": "npm run leaks -w @theo/web",
+    "leaks:built": "npm run leaks:built -w @theo/web",
+    "images": "npm run images -w @theo/web",
+    "icons": "npm run icons -w @theo/web",
+    "check": "npm run typecheck && npm run lint && npm run i18n && npm run test && npm run leaks",
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "package": "node scripts/package.mjs"
+  }
+}

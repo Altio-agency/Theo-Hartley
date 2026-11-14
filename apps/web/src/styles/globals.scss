@@ -1,0 +1,8 @@
+// Global style layers. Component-specific styles live in *.module.scss next to each component.
+@use 'base/root';
+@use 'base/reset';
+@use 'base/layout';
+@use 'base/type';
+@use 'components/buttons';
+@use 'components/surfaces';
+@use 'components/forms';

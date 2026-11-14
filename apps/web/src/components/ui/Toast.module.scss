@@ -1,0 +1,36 @@
+@use '../../styles/abstracts' as *;
+
+.region {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-end: max(space(5), env(safe-area-inset-bottom));
+  z-index: z(toast);
+  display: flex;
+  justify-content: center;
+  padding-inline: space(4);
+  pointer-events: none;
+}
+
+.toast {
+  max-width: 28rem;
+  padding: space(4) space(6);
+  background: color(inverse);
+  color: color(on-inverse);
+  border: 1px solid color(lime);
+  box-shadow: shadow(blue, 6);
+  font-family: var(--font-mono);
+  font-size: rem(12);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  animation: rise 0.3s ease both;
+  @include reduced-motion {
+    animation: none;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
