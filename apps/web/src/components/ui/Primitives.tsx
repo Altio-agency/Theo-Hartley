@@ -11,7 +11,8 @@ export function LocLink({ href, ...rest }: Omit<ComponentProps<typeof Link>, 'hr
   const { locale } = useI18n();
   const external = /^(https?:|mailto:|tel:)/.test(href);
   if (external) return <a href={href} {...(rest as ComponentProps<'a'>)} target={rest.target ?? '_blank'} rel="noopener noreferrer" />;
-  return <Link href={pathFor(locale, href)} {...rest} />;
+  // prefetch is off: a static export names its prefetch files in a way plain hosts do not serve, so each one would be a 404 in the console.
+  return <Link href={pathFor(locale, href)} prefetch={false} {...rest} />;
 }
 
 /** 'The long *way round* Morocco.' with the starred words in the accent italic. */

@@ -3,6 +3,8 @@ export const common = {
   siteTitle: 'Theo Hartley · Small-group journeys across Morocco',
   siteDescription:
     'Twelve seats on a rebuilt school bus, one new route every month across Morocco. Ride along or follow in your own vehicle, and take a photograph home.',
+  // Added to a page description that is too short to be a good search snippet (see pageMeta).
+  descriptionSuffix: 'Small-group journeys across Morocco, by bus or in your own vehicle.',
   skip: 'Skip to content',
   nav: {
     journeys: 'Journeys',

@@ -153,13 +153,24 @@
   color: color(on-accent);
   .muted,
   .eyebrow {
-    color: #c3cbf5;
+    color: color(on-accent-muted);
   }
   .display-1 em,
   .display-2 em,
   .display-3 em,
-  .title em {
+  .title em,
+  em {
     color: color(lime);
+  }
+  // A ghost button keeps its outline look but takes the light text colour on the blue block.
+  .btn--ghost {
+    --btn-fg: #{color(on-accent)};
+    --btn-arrow-fg: #{color(on-accent)};
+    border-color: color(on-accent);
+    @include on-hover {
+      background: color(on-accent);
+      color: color(accent);
+    }
   }
 }
 

@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { PhotoDetail } from '@/components/pages/Shop';
 import { brand } from '@/data/brand.config';
 import { photo, photoSrc } from '@/data/photos';
-import { shopPhotos } from '@/data/site';
+import { shopMeta, shopPhotos } from '@/data/site';
 import { pageLocale } from '@/lib/page';
 import { absoluteUrl, jsonLd, pageMeta } from '@/lib/seo';
 
@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const { locale, m } = await pageLocale(params);
   if (!shopPhotos.includes(id)) return {};
-  return pageMeta({ locale, path: '/prints/' + id, title: photo(id).cap[locale], description: m.site.shop.seoDescription, image: photoSrc(id, 1600) });
+  return pageMeta({ locale, path: '/prints/' + id, title: photo(id).cap[locale], description: `${photo(id).cap[locale]}, ${shopMeta[id].place}. ${m.site.shop.seoDescription}`, image: photoSrc(id, 1600) });
 }
 
 export default async function Page({ params }: Props) {

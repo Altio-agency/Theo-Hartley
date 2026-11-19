@@ -16,11 +16,19 @@ type Input = {
   noindex?: boolean;
 };
 
+/** Search snippets read best at 110 to 155 characters: a short description gets the site line added, a long one is cut at a word. */
+export function fitDescription(text: string, suffix: string): string {
+  let d = text.trim();
+  if (d.length < 110) d = `${d} ${suffix}`;
+  if (d.length > 155) d = `${d.slice(0, 154).replace(/\s+\S*$/, '').replace(/[,;:.\s]+$/, '')}…`;
+  return d;
+}
+
 /** One place for titles, canonical URLs, hreflang alternates and social cards. Titles up to 60 characters, descriptions 120-155. */
 export function pageMeta({ locale, path, title, description, image = '/og.jpg', noindex }: Input): Metadata {
   const common = getMessages(locale).common;
   const t = title ? `${stripEm(title)} · ${brand.name}` : common.siteTitle;
-  const d = description ?? common.siteDescription;
+  const d = fitDescription(description ?? common.siteDescription, common.descriptionSuffix);
   const languages: Record<string, string> = {};
   for (const l of brand.locales) languages[l] = abs(localePath(l, path));
   languages['x-default'] = abs(localePath(brand.defaultLocale, path));

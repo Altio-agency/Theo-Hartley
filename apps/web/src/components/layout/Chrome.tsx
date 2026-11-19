@@ -100,7 +100,7 @@ export function LocaleSwitch() {
       {brand.locales.map((l: Locale, i: number) => (
         <span key={l}>
           {i > 0 && <span aria-hidden="true"> / </span>}
-          <Link href={`/${l}${rest.startsWith('/') ? rest : `/${rest}`}`} hrefLang={l} lang={l} aria-current={l === locale ? 'true' : undefined} className={l === locale ? styles.langOn : styles.lang}>
+          <Link prefetch={false} href={`/${l}${rest.startsWith('/') ? rest : `/${rest}`}`} hrefLang={l} lang={l} aria-current={l === locale ? 'true' : undefined} className={l === locale ? styles.langOn : styles.lang}>
             {l.toUpperCase()}
           </Link>
         </span>
@@ -276,7 +276,7 @@ export function Footer() {
           <div className={styles.demo}>
             <span>{t.demo.banner}</span>
             <button type="button" onClick={() => resetDemo()}>{t.demo.reset}</button>
-            <Link href="/admin/login/">Admin</Link>
+            <Link prefetch={false} href="/admin/login/">Admin</Link>
           </div>
         )}
       </div>

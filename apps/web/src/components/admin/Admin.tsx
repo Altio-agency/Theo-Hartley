@@ -55,12 +55,12 @@ export function AdminShell({ title, actions, children }: { title: string; action
     <div style={{ display: 'grid', minHeight: '100svh', gridTemplateColumns: 'minmax(0, 1fr)' }} className="admin-shell">
       <style>{`@media (min-width: 64em){.admin-shell{grid-template-columns:16rem minmax(0,1fr)!important}.admin-nav{display:flex!important}.admin-toggle{display:none!important}}`}</style>
       <aside className="admin-nav inverse" style={{ display: open ? 'flex' : 'none', flexDirection: 'column', gap: '1.5rem', padding: '1.5rem', position: 'sticky', insetBlockStart: 0, blockSize: '100svh', overflowY: 'auto' }}>
-        <Link href="/admin/" className="inline" style={{ color: 'inherit' }}><Monogram size={32} /><b>Owner area</b></Link>
+        <Link prefetch={false} href="/admin/" className="inline" style={{ color: 'inherit' }}><Monogram size={32} /><b>Owner area</b></Link>
         <nav aria-label="Admin" className="stack--sm stack">
           {NAV.map((n) => {
             const on = n.href === '/admin/' ? pathname === '/admin/' || pathname === '/admin' : pathname.startsWith(n.href.replace(/\/$/, ''));
             return (
-              <Link key={n.href} href={n.href} aria-current={on ? 'page' : undefined} className="mono" style={{ padding: '0.65rem 0.75rem', background: on ? 'var(--c-lime)' : 'transparent', color: on ? 'var(--c-on-lime)' : 'inherit', minHeight: '2.75rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+              <Link prefetch={false} key={n.href} href={n.href} aria-current={on ? 'page' : undefined} className="mono" style={{ padding: '0.65rem 0.75rem', background: on ? 'var(--c-lime)' : 'transparent', color: on ? 'var(--c-on-lime)' : 'inherit', minHeight: '2.75rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                 {n.label}
                 {n.label === 'Messages' && unread > 0 && <span>{unread}</span>}
               </Link>
@@ -68,7 +68,7 @@ export function AdminShell({ title, actions, children }: { title: string; action
           })}
         </nav>
         <div className="stack--sm stack" style={{ marginBlockStart: 'auto' }}>
-          <Link href="/en/" className="mono" style={{ color: 'inherit' }}>View site →</Link>
+          <Link prefetch={false} href="/en/" className="mono" style={{ color: 'inherit' }}>View site →</Link>
           <button type="button" className="tbtn tbtn--line" style={{ color: 'inherit', borderColor: 'var(--c-inverse-line)' }} onClick={() => { adminSignOut(); router.push('/admin/login/'); }}>Sign out</button>
         </div>
       </aside>
@@ -149,7 +149,7 @@ export function Dashboard() {
           <ul style={{ listStyle: 'none', padding: 0 }} className="stack--sm stack">
             {demo.activity.slice(0, 6).map((a) => <li key={a.id}><b>{a.action}</b> <span className="muted">{a.object} · {a.who} · {when(a.at)}</span></li>)}
           </ul>
-          <Link href="/admin/activity/" className="link-underline">All activity</Link>
+          <Link prefetch={false} href="/admin/activity/" className="link-underline">All activity</Link>
         </section>
       </div>
     </AdminShell>
@@ -195,7 +195,7 @@ export function BookingsAdmin() {
   if (ref && b) {
     const j = getJourney(b.journey)!;
     return (
-      <AdminShell title={`Booking ${b.ref}`} actions={<Link href="/admin/bookings/" className="link-underline">← All bookings</Link>}>
+      <AdminShell title={`Booking ${b.ref}`} actions={<Link prefetch={false} href="/admin/bookings/" className="link-underline">← All bookings</Link>}>
         <div className="split">
           <section className="box box--pad-lg stack" style={{ padding: '1.75rem' }}>
             <div className="inline"><Badge tone={b.status === 'confirmed' ? 'lime' : 'mute'}>{b.status}</Badge><span className="muted">{titleOf(b.journey)} · {dateRange(j.start, j.end, 'en')}</span></div>
@@ -233,7 +233,7 @@ export function BookingsAdmin() {
           <thead><tr><th>Reference</th><th>Traveller</th><th>Journey</th><th>Kind</th><th>Total</th><th>Status</th><th /></tr></thead>
           <tbody>
             {list.map((x) => (
-              <tr key={x.ref}><td className="mono">{x.ref}</td><td>{x.traveller.firstName} {x.traveller.lastName}</td><td>{titleOf(x.journey)}</td><td>{x.kind === 'seat' ? `Seat ${x.seat ?? ''}` : 'Convoy'} × {x.party}</td><td>{money(x.total)}</td><td><Badge tone={x.status === 'confirmed' ? 'lime' : 'mute'}>{x.status}</Badge></td><td><Link className="link-underline" href={`/admin/bookings/?ref=${encodeURIComponent(x.ref)}`}>Open</Link></td></tr>
+              <tr key={x.ref}><td className="mono">{x.ref}</td><td>{x.traveller.firstName} {x.traveller.lastName}</td><td>{titleOf(x.journey)}</td><td>{x.kind === 'seat' ? `Seat ${x.seat ?? ''}` : 'Convoy'} × {x.party}</td><td>{money(x.total)}</td><td><Badge tone={x.status === 'confirmed' ? 'lime' : 'mute'}>{x.status}</Badge></td><td><Link prefetch={false} className="link-underline" href={`/admin/bookings/?ref=${encodeURIComponent(x.ref)}`}>Open</Link></td></tr>
             ))}
           </tbody>
         </table>

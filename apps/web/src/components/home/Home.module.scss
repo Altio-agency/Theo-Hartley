@@ -493,6 +493,9 @@
   background: color(accent);
   color: color(on-accent);
   box-shadow: shadow(ink, 12);
+  :global(.eyebrow) {
+    color: color(on-accent-muted); // the accent text colour is too dark on the blue block
+  }
   @include mq(lg) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -507,6 +510,9 @@
 .driverQuote {
   margin-block-start: space(7);
   max-width: 34rem;
+  :global(em) {
+    color: color(lime); // the accent text colour is too dark on the blue block
+  }
 }
 .driverBy {
   display: flex;
@@ -526,7 +532,7 @@
   font-size: rem(12);
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #b9c1f0;
+  color: color(on-accent-muted);
 }
 .driverPhoto {
   min-height: 22rem;
@@ -606,6 +612,9 @@
   }
 }
 .closeText {
+  :global(.display-2 em) {
+    color: color(lime); // the accent text colour is too dark on the ink background
+  }
   display: flex;
   flex-direction: column;
   justify-content: center;

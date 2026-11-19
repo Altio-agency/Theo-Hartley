@@ -29,6 +29,13 @@ $breakpoints: (
   }
 }
 
+/// Makes a standalone link or button at least 44 px tall, the touch target size, without changing how it looks.
+@mixin touch-target {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
 @mixin focus-ring {
   &:focus-visible {
     outline: 3px solid var(--c-accent);

@@ -31,6 +31,8 @@
   }
 }
 .topbarLink {
+  @include touch-target;
+  justify-content: flex-end;
   color: color(lime);
   font-weight: 500;
   text-align: end;
@@ -157,6 +159,7 @@
   color: color(muted);
 }
 .lang {
+  @include touch-target;
   color: color(muted);
   padding: space(2);
   @include on-hover {
@@ -164,6 +167,7 @@
   }
 }
 .langOn {
+  @include touch-target;
   color: color(text);
   font-weight: 500;
   padding: space(2);
@@ -267,6 +271,7 @@
   gap: space(2);
   margin-block-start: space(5);
   a {
+    @include touch-target;
     text-decoration: underline;
     text-underline-offset: 3px;
   }
@@ -284,8 +289,7 @@
   display: grid;
   gap: space(3);
   a {
-    display: inline-block;
-    padding-block: space(1);
+    @include touch-target;
     @include on-hover {
       color: #fff;
       text-decoration: underline;
@@ -350,6 +354,17 @@
   display: flex;
   align-items: center;
   gap: space(4);
+  // The footer bar is ink in both themes, so the language links take the inverse colours there.
+  .langs,
+  .lang {
+    color: color(inverse-muted);
+    @include on-hover {
+      color: color(on-inverse);
+    }
+  }
+  .langOn {
+    color: color(on-inverse);
+  }
 }
 .currency select {
   min-height: 2.75rem;
@@ -358,14 +373,14 @@
   color: #fff;
   border: 1px solid color(inverse-line);
   font-family: var(--font-mono);
-  font-size: rem(12);
+  font-size: rem(16); // 16 px stops iOS zooming into the field
 }
 .legalLinks {
   display: flex;
   flex-wrap: wrap;
   gap: space(4);
   a {
-    padding-block: space(2);
+    @include touch-target;
   }
 }
 .demo {
@@ -381,6 +396,7 @@
   color: #8e9ac9;
   button,
   a {
+    @include touch-target;
     color: color(lime);
     text-decoration: underline;
     text-underline-offset: 3px;

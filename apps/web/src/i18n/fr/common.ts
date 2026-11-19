@@ -4,6 +4,7 @@ export const common: Messages['common'] = {
   siteTitle: 'Theo Hartley · Voyages en petit groupe à travers le Maroc',
   siteDescription:
     'Douze places à bord d’un bus scolaire reconstruit, un nouvel itinéraire chaque mois à travers le Maroc. Montez à bord ou suivez dans votre propre véhicule, et rapportez une photographie.',
+  descriptionSuffix: 'Voyages en petit groupe à travers le Maroc, en bus ou dans votre propre véhicule.',
   skip: 'Aller au contenu',
   nav: {
     journeys: 'Voyages',

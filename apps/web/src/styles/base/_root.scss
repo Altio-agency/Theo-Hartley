@@ -14,6 +14,7 @@
   --c-accent: #2336c7;
   --c-accent-text: #2336c7;
   --c-on-accent: #ffffff;
+  --c-on-accent-muted: #dfe5ff; // 6.9:1 on the light accent, 14.7:1 on ink
   --c-lime: #d6f25b;
   --c-on-lime: #0a1230;
   --c-inverse: #0a1230;
@@ -43,9 +44,10 @@
   --c-muted: #a8b2d2;
   --c-border: #4a5791;
   --c-line: #2a3566;
-  --c-accent: #4d63f0;
+  --c-accent: #3a4ddb; // darker than before so white, lime and muted text on it reach 4.5:1 (axe)
   --c-accent-text: #9dabff;
   --c-on-accent: #ffffff;
+  --c-on-accent-muted: #dfe5ff;
   --c-lime: #d6f25b;
   --c-on-lime: #0a1230;
   --c-inverse: #060b1c;
@@ -55,7 +57,7 @@
   --c-inverse-muted: #9aa6d6;
   --c-danger: #ff7a68;
   --c-highlight: #1b2440;
-  --c-shadow: #4d63f0;
+  --c-shadow: #3a4ddb;
   --c-shadow-ink: #000000;
   --c-grid: rgba(238, 241, 250, 0.06);
   --c-field: #0e1630;

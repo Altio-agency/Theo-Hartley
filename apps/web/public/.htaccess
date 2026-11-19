@@ -1,5 +1,11 @@
 # Apache settings for a static host (Hostinger, cPanel, any Apache server). Upload the contents of the `out` folder.
 Options -Indexes
+ServerSignature Off
+
+# Never serve dotfiles, source maps, env files, lock files or backups
+<FilesMatch "^\.(?!well-known)|\.(map|env|log|bak|sql|sqlite|db|lock)$|^(package(-lock)?\.json|\.env.*)$">
+  Require all denied
+</FilesMatch>
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
@@ -15,9 +21,14 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
-  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Frame-Options "DENY"
+  # Everything is served from this origin: no third-party scripts, styles, fonts or frames. Inline script and style stay allowed because the static export inlines its bootstrap code.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+  Header always set Cross-Origin-Resource-Policy "same-site"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always unset X-Powered-By
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
   # Fingerprinted build files and images can be cached for a year
   <FilesMatch "\.(webp|woff2|js|css|svg|png)$">

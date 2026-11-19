@@ -74,6 +74,12 @@
   padding-block-end: 3px;
   letter-spacing: 0.1em;
   @include focus-ring;
+  // A bigger tap area on touch screens; the underline stays tight to the text.
+  @media (pointer: coarse) {
+    @include touch-target;
+    padding-block-end: 0;
+    box-sizing: border-box;
+  }
 }
 
 .prose {
