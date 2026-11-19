@@ -15,7 +15,7 @@ const BUILT_ONLY = [
   { re: /@[a-z0-9-]+\.example\b|theo-hartley\.example/i, why: 'example domain (set NEXT_PUBLIC_SITE_URL and NEXT_PUBLIC_EMAIL)', noJs: true },
   { re: /212600000000|\+212 6 00 00 00 00/, why: 'placeholder phone (set NEXT_PUBLIC_WHATSAPP and NEXT_PUBLIC_PHONE)', noJs: true },
 ];
-const SKIP_DIRS = new Set(['node_modules', '.next', 'out', 'images', 'icons']);
+const SKIP_DIRS = new Set(['node_modules', '.next', 'out', 'images', 'icons', 'client', 'generated', 'uploads', 'uploads-test']);
 const TEXT = /\.(tsx?|mjs|js|json|scss|css|html|txt|md|webmanifest|svg|xml)$/;
 
 function* walk(dir) {
@@ -45,6 +45,8 @@ const scan = (dir, rules, label) => {
 scan(path.join(root, 'src'), BANNED, 'source');
 scan(path.join(root, 'scripts'), BANNED, 'source');
 scan(path.join(root, 'public'), BANNED, 'public');
+// The backend ships with the template, so it is scanned too (its tests are not shipped output).
+for (const d of ['src', 'prisma', 'scripts']) scan(path.join(root, '..', 'api', d), BANNED, 'api');
 if (process.argv.includes('--built') && fs.existsSync(path.join(root, 'out'))) {
   scan(path.join(root, 'out'), [...BANNED, ...(process.env.ALLOW_PLACEHOLDER_BUILD ? [] : BUILT_ONLY)], 'built');
 }
