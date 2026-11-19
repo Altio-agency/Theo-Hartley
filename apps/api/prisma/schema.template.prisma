@@ -1,0 +1,285 @@
+// Single source of truth. `npm run db:schema` renders prisma/generated/schema.prisma for the engine in DB_PROVIDER
+// (sqlite for local and demo, postgresql for production). Only types that exist in both engines are used:
+// strings instead of enums, Json for translated text, Int for money (minor units, EUR), DateTime in UTC.
+
+generator client {
+  provider      = "prisma-client-js"
+  output        = "../client"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "__PROVIDER__"
+  url      = env("DATABASE_URL")
+}
+
+model Setting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+}
+
+/// Sequence numbers for booking and order references.
+model Counter {
+  key   String @id
+  value Int    @default(0)
+}
+
+model User {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  firstName      String
+  lastName       String
+  role           String    @default("customer") // customer | staff | owner
+  passwordHash   String
+  country        String    @default("")
+  whatsapp       String    @default("")
+  locale         String    @default("en")
+  newsletter     Boolean   @default(false)
+  emailVerified  Boolean   @default(false)
+  verifyHash     String?   // sha256 of the emailed token
+  verifyExpires  DateTime?
+  resetHash      String?
+  resetExpires   DateTime?
+  totpSecret     String?
+  totpEnabled    Boolean   @default(false)
+  failedLogins   Int       @default(0)
+  lockedUntil    DateTime?
+  active         Boolean   @default(true)
+  createdAt      DateTime  @default(now())
+  lastSeenAt     DateTime  @default(now())
+  limitOverride  String?   // owner note when the booking limit was waived for this person
+  sessions       Session[]
+  bookings       Booking[]
+  orders         Order[]
+}
+
+model Session {
+  id        String   @id // sha256 of the cookie token
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  csrf      String
+  ip        String?
+  ua        String?
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  lastSeen  DateTime @default(now())
+
+  @@index([userId])
+}
+
+model Journey {
+  id           String    @id @default(cuid())
+  slug         String    @unique
+  title        Json?     // { en, fr } optional: the site can also keep the words in its own message files
+  start        DateTime
+  end          DateTime
+  days         Int
+  km           Int       @default(0)
+  seats        Int       @default(12)
+  offlineSeats Int       @default(0) // seats already sold outside the site: they occupy seat numbers 1..n
+  ownCap       Int       @default(10)
+  offlineOwn   Int       @default(0)
+  price        Int       // per seat, minor units
+  ownPrice     Int       // per own vehicle spot (per person), minor units
+  status       String    @default("draft") // draft | open | full | closed | done
+  cover        String    @default("")
+  towns        Json
+  stops        Json
+  plates       Json
+  lockVersion  Int       @default(0) // bumped inside the booking transaction: this is the row lock
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  bookings     Booking[]
+
+  @@index([status, start])
+}
+
+model Booking {
+  id            String    @id @default(cuid())
+  ref           String    @unique
+  userId        String
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  journeyId     String
+  journey       Journey   @relation(fields: [journeyId], references: [id], onDelete: Restrict)
+  kind          String    // seat | own_vehicle
+  party         Int
+  seatNumbers   String    @default("") // "4,5" for seat bookings, empty for own vehicle
+  status        String    @default("held") // held | confirmed | completed | cancelled | no_show | expired
+  total         Int
+  deposit       Int
+  currency      String    @default("EUR")
+  createdAt     DateTime  @default(now())
+  holdExpiresAt DateTime?
+  depositPaidAt DateTime?
+  endedAt       DateTime? // cancelled or expired at
+  traveller     Json
+  termsVersion  String
+  adminNote     String?
+  history       Json
+  idemKey       String?
+  updatedAt     DateTime  @updatedAt
+
+  @@unique([userId, idemKey])
+  @@index([journeyId, status])
+  @@index([userId, status])
+  @@index([status, holdExpiresAt])
+}
+
+model GalleryPhoto {
+  id        String   @id @default(cuid())
+  base      String   @unique // files are "<base>-<width>.webp"
+  w         Int
+  h         Int
+  orientation String // landscape | portrait | square
+  alt       Json
+  caption   Json
+  tags      String   @default("")
+  focalX    Int      @default(50)
+  focalY    Int      @default(50)
+  slot      Int?     // pinned to one of the first 40 slots
+  sortOrder Int      @default(0)
+  seeded    Boolean  @default(false) // served from the site's own image folder instead of uploads
+  createdAt DateTime @default(now())
+
+  @@index([sortOrder])
+}
+
+model ShopPhoto {
+  id               String      @id @default(cuid())
+  slug             String      @unique
+  title            Json
+  alt              Json
+  place            String      @default("")
+  chapter          String      @default("")
+  takenAt          String      @default("")
+  journeySlug      String?
+  orientation      String
+  w                Int
+  h                Int
+  previewBase      String      // public watermarked files: "<previewBase>-<width>.webp"
+  originalPath     String?     // PRIVATE file name inside the private folder; null for seeded sample photos
+  personalPrice    Int?        // null = the default from settings
+  commercialPrice  Int?
+  active           Boolean     @default(true)
+  watermarkVersion Int         @default(1)
+  seeded           Boolean     @default(false)
+  createdAt        DateTime    @default(now())
+  items            OrderItem[]
+
+  @@index([active])
+}
+
+model Order {
+  id        String      @id @default(cuid())
+  ref       String      @unique
+  userId    String?
+  user      User?       @relation(fields: [userId], references: [id], onDelete: SetNull)
+  email     String
+  name      String
+  status    String      @default("waiting") // waiting | paid | cancelled
+  total     Int
+  currency  String      @default("EUR")
+  createdAt DateTime    @default(now())
+  paidAt    DateTime?
+  idemKey   String?     @unique
+  items     OrderItem[]
+
+  @@index([email])
+  @@index([status])
+}
+
+model OrderItem {
+  id          String          @id @default(cuid())
+  orderId     String
+  order       Order           @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  photoId     String
+  photo       ShopPhoto       @relation(fields: [photoId], references: [id], onDelete: Restrict)
+  licence     String          // personal | commercial
+  price       Int
+  tokens      DownloadToken[]
+}
+
+model DownloadToken {
+  id         String    @id // sha256 of the token in the emailed link
+  itemId     String
+  item       OrderItem @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  expiresAt  DateTime
+  usesLeft   Int
+  createdAt  DateTime  @default(now())
+  logs       DownloadLog[]
+
+  @@index([itemId])
+}
+
+model DownloadLog {
+  id        String        @id @default(cuid())
+  tokenId   String
+  token     DownloadToken @relation(fields: [tokenId], references: [id], onDelete: Cascade)
+  ipHash    String
+  at        DateTime      @default(now())
+}
+
+model Post {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  category  String   @default("story")
+  title     Json
+  excerpt   Json
+  body      Json     // { en: "paragraphs separated by blank lines", fr: "..." }
+  cover     String   @default("")
+  minutes   Int      @default(4)
+  published Boolean  @default(false)
+  publishedAt DateTime?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  topic     String
+  body      String
+  ipHash    String?
+  read      Boolean  @default(false)
+  replied   Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([read, createdAt])
+}
+
+model ConsentLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  email     String?
+  what      String
+  ipHash    String?
+  at        DateTime @default(now())
+}
+
+model DataRequest {
+  id        String   @id @default(cuid())
+  email     String
+  kind      String   // access | export | delete | correct | object
+  details   String   @default("")
+  status    String   @default("open") // open | done
+  createdAt DateTime @default(now())
+  dueAt     DateTime? // legal answer date (30 days)
+  doneAt    DateTime?
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  actorName  String
+  actorRole  String
+  action     String
+  entity     String
+  entityId   String?
+  detail     String   @default("")
+  ip         String?
+  at         DateTime @default(now())
+
+  @@index([at])
+}

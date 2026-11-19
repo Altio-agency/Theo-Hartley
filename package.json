@@ -4,8 +4,12 @@
   "private": true,
   "type": "module",
   "description": "Front-end template for a small-group tour operator: journeys, booking, photo shop and owner area.",
-  "engines": { "node": ">=22" },
-  "workspaces": ["apps/*"],
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
   "scripts": {
     "dev": "npm run dev -w @theo/web",
     "build": "npm run build -w @theo/web",
@@ -18,8 +22,25 @@
     "leaks:built": "npm run leaks:built -w @theo/web",
     "images": "npm run images -w @theo/web",
     "icons": "npm run icons -w @theo/web",
-    "check": "npm run typecheck && npm run lint && npm run i18n && npm run test && npm run leaks",
+    "check": "npm run typecheck && npm run lint && npm run i18n && npm run test && npm run leaks && npm run api:typecheck && npm run api:test",
     "audit:prod": "npm audit --omit=dev --audit-level=high",
-    "package": "node scripts/package.mjs"
+    "package": "node scripts/package.mjs",
+    "api": "npm run start -w @theo/api",
+    "api:dev": "npm run dev -w @theo/api",
+    "api:setup": "npm run setup -w @theo/api",
+    "api:test": "npm run test -w @theo/api",
+    "api:typecheck": "npm run typecheck -w @theo/api",
+    "e2e": "npm run e2e -w @theo/web",
+    "test:e2e": "npm run build:preview && npm run e2e",
+    "build:preview": "npm run build:preview -w @theo/web",
+    "check:all": "npm run check && npm run audit:prod && npm run test:e2e"
+  },
+  "overrides": {
+    "effect": "$effect",
+    "deepmerge-ts": "$deepmerge-ts"
+  },
+  "devDependencies": {
+    "effect": "^3.22.5",
+    "deepmerge-ts": "^8.0.2"
   }
 }

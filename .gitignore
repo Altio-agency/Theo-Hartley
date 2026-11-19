@@ -38,3 +38,17 @@ Thumbs.db
 npm-debug.log*
 yarn-debug.log*
 .vercel
+
+# backend
+apps/api/.env
+apps/api/.first-login.txt
+apps/api/prisma/generated/
+apps/api/prisma/client/
+apps/api/prisma/*.db
+apps/api/prisma/*.db-journal
+apps/api/uploads/
+apps/api/uploads-test/
+apps/api/backups/
+lh-out/
+test-results/
+playwright-report/
