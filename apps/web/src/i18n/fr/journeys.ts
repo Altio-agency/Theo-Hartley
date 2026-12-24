@@ -167,6 +167,7 @@ export const journeys: Messages['journeys'] = {
     atLimit: 'Vous avez déjà {max} réservations actives. Terminez-en ou annulez-en une pour en faire une autre.',
     coolOff: 'Vous êtes en pause après {after} voyages d’affilée. Vous pourrez réserver de nouveau après le {date}.',
     noSeats: 'Désolé, ces places viennent d’être prises.',
+    justTaken: 'Quelqu’un vient de prendre cette place. Revenez au voyage et choisissez-en une autre.',
     needSignIn: 'Connectez-vous pour retenir une place.',
     signIn: 'Se connecter',
     createAccount: 'Créer un compte',

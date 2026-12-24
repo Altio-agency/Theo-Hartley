@@ -165,6 +165,7 @@ export const journeys = {
     atLimit: 'You already hold {max} active bookings. Complete or cancel one to book another.',
     coolOff: 'You are on a break after {after} journeys in a row. You can book again after {date}.',
     noSeats: 'Sorry, those seats were just taken.',
+    justTaken: 'Someone just took this place. Please go back to the journey and choose another one.',
     needSignIn: 'Sign in to hold a seat.',
     signIn: 'Sign in',
     createAccount: 'Create an account',

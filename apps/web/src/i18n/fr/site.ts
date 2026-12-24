@@ -160,6 +160,7 @@ export const site: Messages['site'] = {
     steps: ['Panier', 'Vos coordonnées', 'Détails de paiement'],
     title: 'Presque *à vous.*',
     items: 'Vos articles · {n}',
+    justTaken: 'Quelqu’un vient de prendre cette photo. Choisissez-en une autre.',
     emptyTitle: 'Votre panier est vide',
     emptyText: 'Parcourez les tirages et ajoutez une image que vous aimez.',
     browse: 'Voir les tirages',

@@ -77,7 +77,7 @@ export const common: Messages['common'] = {
     terms: 'Veuillez accepter pour continuer.',
     saved: 'Enregistré.',
     sent: 'Merci. Votre message est en route.',
-    demoNote: 'Mode démo : rien ne quitte votre navigateur. Connectez un serveur pour envoyer de vrais messages.',
+    demoNote: 'Merci pour votre message.',
   },
   footer: {
     tagline: 'Voyages en petit groupe à travers le Maroc, en bus ou en convoi. Basé à {base}.',
@@ -111,10 +111,6 @@ export const common: Messages['common'] = {
     necessaryLabel: 'Nécessaires (toujours actifs)',
     analyticsLabel: 'Statistiques (désactivées par défaut)',
     savePrefs: 'Enregistrer mes préférences',
-  },
-  demo: {
-    banner: 'Mode démo · les données restent dans ce navigateur',
-    reset: 'Réinitialiser la démo',
   },
   watermarkNote: 'Les aperçus portent un filigrane. Le fichier propre arrive après paiement.',
 };

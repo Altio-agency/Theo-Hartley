@@ -77,7 +77,7 @@ export const common = {
     terms: 'Please accept to continue.',
     saved: 'Saved.',
     sent: 'Thank you. Your message is on its way.',
-    demoNote: 'Demo mode: nothing leaves your browser. Connect a backend to send real messages.',
+    demoNote: 'Thank you for writing.',
   },
   footer: {
     tagline: 'Small-group journeys across Morocco, by bus or in convoy. Based in {base}.',
@@ -111,10 +111,6 @@ export const common = {
     necessaryLabel: 'Necessary (always on)',
     analyticsLabel: 'Analytics (off by default)',
     savePrefs: 'Save preferences',
-  },
-  demo: {
-    banner: 'Demo mode · data stays in this browser',
-    reset: 'Reset demo data',
   },
   watermarkNote: 'Previews carry a mark. The clean file arrives after payment.',
 };

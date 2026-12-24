@@ -25,7 +25,7 @@ npm run api:setup           # database + owner account + journeys, gallery, shop
 npm run api:dev             # http://localhost:4200
 ```
 
-Demo sign-ins (website demo mode, set in `apps/web/src/data/brand.config.ts`): traveller `imane@example.test` / `DemoPass-2026`; owner area `/admin/login/` with `theo@example.test` / `DemoAdmin-2026` / code `482913`. The backend writes a random owner password to `apps/api/.first-login.txt` (ignored by git); change it after the first sign-in.
+Demo sign-ins (website demo mode, set in `apps/web/src/data/brand.config.ts`): traveller `imane@example.test` / `TravelPass-2026`; owner area `/admin/login/` with `theo@example.test` / `OwnerPass-2026` / code `482913`. The backend writes a random owner password to `apps/api/.first-login.txt` (ignored by git); change it after the first sign-in.
 
 ## Checks and tests
 

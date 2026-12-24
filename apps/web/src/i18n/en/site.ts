@@ -159,6 +159,7 @@ export const site = {
     steps: ['Cart', 'Your details', 'Payment details'],
     title: 'Almost *yours.*',
     items: 'Your items · {n}',
+    justTaken: 'Someone just took this photo. Please choose another one.',
     emptyTitle: 'Your cart is empty',
     emptyText: 'Browse the prints and add a frame you love.',
     browse: 'Browse the prints',

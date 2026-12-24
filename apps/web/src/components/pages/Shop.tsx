@@ -157,6 +157,7 @@ export function CartPage({ m }: { m: Site['cart'] }) {
     if (!ok) next.ok = t.forms.terms;
     setErrors(next);
     if (Object.keys(next).length > 0) return;
+    if (!brand.acceptOrders) return setErrors({ form: m.justTaken });
     const order = placeOrder(n, em);
     if (order) setDone(order);
   };
@@ -212,6 +213,7 @@ export function CartPage({ m }: { m: Site['cart'] }) {
           </fieldset>
           <CheckField label={m.licenceOk} checked={ok} onChange={(e) => setOk(e.target.checked)} error={errors.ok} />
           <CheckField label={m.newsletter} checked={news} onChange={(e) => setNews(e.target.checked)} />
+          {errors.form && <p className="notice" role="alert">{errors.form}</p>}
           <div className="inline">
             <Button type="submit">{m.place}</Button>
             <button type="button" className="tbtn tbtn--line" onClick={() => clearCart()}>{t.btn.remove}</button>

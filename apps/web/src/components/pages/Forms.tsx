@@ -59,7 +59,6 @@ export function ContactPage({ m }: { m: Messages['site']['contact'] }) {
               <CheckField label={m.consent} checked={form.consent} onChange={(e) => setForm({ ...form, consent: e.target.checked })} error={errors.consent} />
               <Honeypot />
               <div><Button type="submit">{m.submit}</Button></div>
-              {brand.demoMode && <p className="hint">{t.forms.demoNote}</p>}
             </form>
           )}
         </div>

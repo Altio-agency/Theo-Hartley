@@ -86,7 +86,7 @@ export function BookingDetails({ m, items, countries }: Props) {
     if (Object.keys(next).length > 0) return;
     const res = createHold({ slug: journey.slug, kind, party, seat, traveller: form });
     if (!res.ok) {
-      setFormError(res.error === 'no_seats' ? b.noSeats : res.error === 'cool_off' ? fmt(b.coolOff, { after: brand.booking.breakAfter, date: limit.canBookAfter ? formatDate(limit.canBookAfter, locale, 'long') : '' }) : res.error === 'at_limit' ? fmt(b.atLimit, { max: limit.max }) : b.needSignIn);
+      setFormError(res.error === 'just_taken' ? b.justTaken : res.error === 'no_seats' ? b.noSeats : res.error === 'cool_off' ? fmt(b.coolOff, { after: brand.booking.breakAfter, date: limit.canBookAfter ? formatDate(limit.canBookAfter, locale, 'long') : '' }) : res.error === 'at_limit' ? fmt(b.atLimit, { max: limit.max }) : b.needSignIn);
       return;
     }
     router.push(`${pathFor(locale, '/booking')}?ref=${encodeURIComponent(res.value.ref)}`);

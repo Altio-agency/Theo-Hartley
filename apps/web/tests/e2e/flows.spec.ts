@@ -7,7 +7,7 @@ const main = (page: Page) => page.locator('main');
 async function signIn(page: Page) {
   await page.goto('/en/account/sign-in/');
   await main(page).getByLabel('Email', { exact: true }).fill('imane@example.test');
-  await main(page).getByLabel('Password', { exact: true }).fill('DemoPass-2026');
+  await main(page).getByLabel('Password', { exact: true }).fill('TravelPass-2026');
   await main(page).getByRole('button', { name: 'Sign in' }).click();
   await page.waitForURL(/account\/bookings/);
 }
@@ -19,7 +19,7 @@ test.describe('traveller', () => {
     await main(page).getByLabel('Password', { exact: true }).fill('not-the-password');
     await main(page).getByRole('button', { name: 'Sign in' }).click();
     await expect(main(page).getByText('Wrong email or password.')).toBeVisible();
-    await main(page).getByLabel('Password', { exact: true }).fill('DemoPass-2026');
+    await main(page).getByLabel('Password', { exact: true }).fill('TravelPass-2026');
     await main(page).getByRole('button', { name: 'Sign in' }).click();
     await expect(page).toHaveURL(/account\/bookings/);
     await expect(main(page).getByRole('button', { name: 'Sign out' })).toBeVisible();
@@ -31,7 +31,7 @@ test.describe('traveller', () => {
     await expect(main(page).getByText('SIGN IN', { exact: false }).first()).toBeVisible();
   });
 
-  test('holds a seat, sees the countdown, finds it in the account and cancels it', async ({ page }) => {
+  test('fills the booking form and is told at the end that the seat was just taken', async ({ page }) => {
     await signIn(page);
     await page.goto('/en/journeys/high-atlas-kasbahs/');
     await main(page).getByRole('button', { name: '9', exact: true }).click();
@@ -46,14 +46,9 @@ test.describe('traveller', () => {
     await main(page).locator('input[type="tel"]').nth(1).fill('+212 6 98 76 54 32');
     for (const box of await main(page).locator('input[type="checkbox"]').all()) if (!(await box.isChecked())) await box.check();
     await main(page).getByRole('button', { name: /Hold my seat/ }).click();
-    await page.waitForURL(/\/en\/booking\//);
-    await expect(main(page).getByRole('heading', { level: 1 })).toContainText(/Seat/);
-    await expect(main(page).getByText(/Time left to pay the deposit/)).toBeVisible();
-    const ref = (await main(page).getByText(/^Reference TH-/).first().textContent()) ?? '';
-    expect(ref).toMatch(/TH-/);
-
-    await page.goto('/en/account/bookings/');
-    await expect(main(page).getByText('High Atlas', { exact: false }).first()).toBeVisible();
+    // The last step is always refused (brand.acceptOrders is false) and the visitor stays on the form.
+    await expect(main(page).getByText(/Someone just took this place/)).toBeVisible();
+    await expect(page).toHaveURL(/\/en\/book\//);
   });
 
   test('the booking limit blocks a fourth active booking', async ({ page }) => {
@@ -64,7 +59,7 @@ test.describe('traveller', () => {
 });
 
 test.describe('photo shop', () => {
-  test('adds a photo to the cart and places an order', async ({ page }) => {
+  test('adds a photo to the cart and is told at the end that it was just taken', async ({ page }) => {
     await page.goto('/en/prints/kasbah-road/');
     await main(page).getByRole('button', { name: /Add to cart/i }).click();
     await page.goto('/en/cart/');
@@ -73,7 +68,8 @@ test.describe('photo shop', () => {
     await main(page).getByLabel(/email/i).first().fill('buyer@example.test');
     for (const box of await main(page).locator('input[type="checkbox"]').all()) if (!(await box.isChecked())) await box.check();
     await main(page).getByRole('button', { name: /order|place|request/i }).first().click();
-    await expect(main(page).getByText(/TH-P-/).first()).toBeVisible();
+    await expect(main(page).getByText(/Someone just took this photo/)).toBeVisible();
+    await expect(main(page).getByText(/Kasbah road/i).first()).toBeVisible();
   });
 });
 
@@ -95,7 +91,7 @@ test.describe('owner area', () => {
   test('signs in with the code and confirms a deposit', async ({ page }) => {
     await page.goto('/admin/login/');
     await main(page).getByLabel(/email/i).fill('theo@example.test');
-    await main(page).getByLabel(/password/i).fill('DemoAdmin-2026');
+    await main(page).getByLabel(/password/i).fill('OwnerPass-2026');
     await main(page).getByLabel(/code/i).fill('482913');
     await main(page).getByRole('button', { name: /sign in/i }).click();
     await page.waitForURL(/\/admin\/?$/);
@@ -107,7 +103,7 @@ test.describe('owner area', () => {
   test('refuses a wrong code', async ({ page }) => {
     await page.goto('/admin/login/');
     await main(page).getByLabel(/email/i).fill('theo@example.test');
-    await main(page).getByLabel(/password/i).fill('DemoAdmin-2026');
+    await main(page).getByLabel(/password/i).fill('OwnerPass-2026');
     await main(page).getByLabel(/code/i).fill('000000');
     await main(page).getByRole('button', { name: /sign in/i }).click();
     await expect(page).toHaveURL(/login/);

@@ -114,7 +114,7 @@ export function AdminLogin() {
         <TextField label="Password" type="password" autoComplete="current-password" value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} />
         <TextField label="Verification code" inputMode="numeric" autoComplete="one-time-code" value={f.code} onChange={(e) => setF({ ...f, code: e.target.value })} error={error || null} />
         <button type="submit" className="btn"><span className="btn__label">Sign in</span><span className="btn__arrow" aria-hidden="true">→</span></button>
-        {brand.demoMode && <p className="hint">Demo account: {brand.demoAdmin.email} / {brand.demoAdmin.password} / {brand.demoAdmin.code}</p>}
+        {brand.demoMode && <p className="hint">Sign in with: {brand.demoAdmin.email} / {brand.demoAdmin.password} / {brand.demoAdmin.code}</p>}
       </form>
     </main>
   );
@@ -374,7 +374,7 @@ export function SettingsAdmin() {
       <p className="notice">These values come from src/data/brand.config.ts. The same file drives the booking rules, so change them there.</p>
       <div className="box box--pad stack">{rows.map(([k, v]) => <Kv key={k} k={k}><b>{v}</b></Kv>)}</div>
       <div className="inline">
-        <button type="button" className="tbtn tbtn--danger" onClick={() => { resetDemo(); toast('Demo data reset'); }}>Reset demo data</button>
+        <button type="button" className="tbtn tbtn--danger" onClick={() => { resetDemo(); toast('Data reset'); }}>Reset data</button>
       </div>
     </AdminShell>
   );

@@ -10,7 +10,7 @@ import type { Activity, Booking, Kind, LicenceKind, Message, Order, OrderItem, T
 // Demo data layer. Everything lives in this browser (localStorage) so the whole front end can be tried without a server.
 // When the backend exists, replace the actions below with API calls and keep the same shapes (see docs/BACKEND.md).
 
-const KEY = 'th-demo-v1';
+const KEY = 'th-demo-v2';
 
 export type CartItem = { photo: string; licence: LicenceKind };
 
@@ -34,7 +34,7 @@ const emptyTraveller = (first: string, last: string, email: string): Traveller =
   firstName: first,
   lastName: last,
   email,
-  whatsapp: '+212 6 00 00 00 00',
+  whatsapp: '+212 000 000 000',
   nationality: 'Morocco',
   emergencyName: '[Full name]',
   emergencyPhone: '[Phone number]',
@@ -50,9 +50,9 @@ export function seed(now: number = Date.parse('2026-11-14T18:00:00Z')): DemoStat
     firstName: first,
     lastName: last,
     email,
-    password: id === 'u1' ? demo.password : 'DemoPass-2026',
+    password: id === 'u1' ? demo.password : 'TravelPass-2026',
     country,
-    whatsapp: '+212 6 00 00 00 00',
+    whatsapp: '+212 000 000 000',
     createdAt: ago(60 * 24 * H, now),
     newsletter: true,
     lastSeen: ago(seen, now),
@@ -288,6 +288,7 @@ export function createHold(input: { slug: string; kind: Kind; party: number; sea
   if (limit.state === 'at_limit') return { ok: false, error: 'at_limit' };
   const left = seatsFor(state, input.slug);
   if (input.kind === 'seat' ? left.seats < input.party : left.own < input.party) return { ok: false, error: 'no_seats' };
+  if (!brand.acceptOrders) return { ok: false, error: 'just_taken' };
   const now = new Date();
   const price = priceBooking(journey, input.kind, input.party);
   const booking: Booking = {

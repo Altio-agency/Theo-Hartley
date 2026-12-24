@@ -7,7 +7,7 @@ import { brand, type Currency, type Locale } from '@/data/brand.config';
 import { nextJourney } from '@/data/journeys';
 import { fmt } from '@/i18n';
 import { pathFor, useCurrency, useI18n } from '@/lib/i18n-client';
-import { currentUser, seatsFor, useDemo, resetDemo } from '@/lib/store';
+import { currentUser, seatsFor, useDemo } from '@/lib/store';
 import { useDialog } from '@/lib/useDialog';
 import { Button, LocLink } from '@/components/ui/Primitives';
 import styles from './Chrome.module.scss';
@@ -274,8 +274,6 @@ export function Footer() {
         </div>
         {brand.demoMode && (
           <div className={styles.demo}>
-            <span>{t.demo.banner}</span>
-            <button type="button" onClick={() => resetDemo()}>{t.demo.reset}</button>
             <Link prefetch={false} href="/admin/login/">Admin</Link>
           </div>
         )}

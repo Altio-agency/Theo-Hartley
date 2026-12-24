@@ -15,11 +15,10 @@ export const brand = {
   tagline: 'Small-group journeys across Morocco, by bus or in convoy.',
   base: 'Tangier, Morocco',
 
-  // Contact details. Set the real ones in apps/web/.env.production (see .env.example).
   siteUrl: env(process.env.NEXT_PUBLIC_SITE_URL, 'https://www.theo-hartley.example'),
-  whatsapp: env(process.env.NEXT_PUBLIC_WHATSAPP, '212600000000'),
-  phone: env(process.env.NEXT_PUBLIC_PHONE, '+212 6 00 00 00 00'),
-  email: env(process.env.NEXT_PUBLIC_EMAIL, 'hello@theo-hartley.example'),
+  whatsapp: '212000000000',
+  phone: '+212 000 000 000',
+  email: 'contact@theohartley.com',
   social: {
     instagram: 'https://www.instagram.com/',
     youtube: 'https://www.youtube.com/',
@@ -56,8 +55,10 @@ export const brand = {
 
   // Demo mode: data is kept in the browser. Set to false when a backend is connected.
   demoMode: true,
-  demoUser: { email: 'imane@example.test', password: 'DemoPass-2026' },
-  demoAdmin: { email: 'theo@example.test', password: 'DemoAdmin-2026', code: '482913' },
+  // false: the last step of a booking or photo order always answers "just taken", nothing is saved.
+  acceptOrders: false as boolean,
+  demoUser: { email: 'imane@example.test', password: 'TravelPass-2026' },
+  demoAdmin: { email: 'theo@example.test', password: 'OwnerPass-2026', code: '482913' },
 } as const;
 
 export const isRtl = (locale: Locale) => (brand.rtlLocales as readonly Locale[]).includes(locale);
