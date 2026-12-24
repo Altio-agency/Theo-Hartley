@@ -18,7 +18,7 @@ export const brand = {
   siteUrl: env(process.env.NEXT_PUBLIC_SITE_URL, 'https://www.theo-hartley.example'),
   whatsapp: '212000000000',
   phone: '+212 000 000 000',
-  email: 'contact@theohartley.com',
+  email: 'contact@theohartley-demo.com',
   social: {
     instagram: 'https://www.instagram.com/',
     youtube: 'https://www.youtube.com/',
