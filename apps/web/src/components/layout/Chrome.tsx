@@ -279,6 +279,12 @@ export function Footer() {
             <Link prefetch={false} href="/admin/login/">Admin</Link>
           </div>
         )}
+        <p className={styles.credit}>
+          {t.footer.demoCredit}{' '}
+          <a href="https://altioagency.com" target="_blank" rel="noopener">
+            Altio
+          </a>
+        </p>
       </div>
     </footer>
   );

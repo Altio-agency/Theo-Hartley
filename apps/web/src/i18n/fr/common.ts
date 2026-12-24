@@ -97,6 +97,7 @@ export const common: Messages['common'] = {
     accessibility: 'Accessibilité',
     data: 'Vos données',
     sale: 'Conditions de vente',
+    demoCredit: 'Site de démonstration réalisé par',
     rights: '© {year} {name}',
     currency: 'Devise',
   },

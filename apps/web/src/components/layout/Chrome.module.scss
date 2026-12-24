@@ -350,6 +350,21 @@
     align-items: center;
   }
 }
+.credit {
+  margin-block-start: space(6);
+  padding-block-start: space(4);
+  border-block-start: 1px solid color(inverse-line);
+  text-align: center;
+  font-size: rem(14);
+  color: #8e9ac9;
+  a {
+    display: inline-block;
+    padding-block: space(2);
+    color: color(on-inverse);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
 .prefs {
   display: flex;
   align-items: center;

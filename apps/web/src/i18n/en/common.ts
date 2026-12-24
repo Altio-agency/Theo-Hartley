@@ -97,6 +97,7 @@ export const common = {
     accessibility: 'Accessibility',
     data: 'Your data',
     sale: 'Terms of sale',
+    demoCredit: 'Demo site made by',
     rights: '© {year} {name}',
     currency: 'Currency',
   },
